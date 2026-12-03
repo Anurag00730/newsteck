@@ -1,155 +1,106 @@
 {
-  "date": "December 02, 2026",
-  "timestamp": "05:40 PM IST",
+  "date": "December 03, 2026",
+  "timestamp": "09:01 PM IST",
   "sections": {
     "world": [
       {
-        "title": "Bill to expand India's parliament reaches upper house",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNemFKUklGZjQ0d2hQR3Y4ZnhEUFhCMGQ2dGJoSUJWX2x5eWJBTUN5RTI3ZWltZzBydUJoa0IwSWxVbnhtNVBBbDg3Vmd6X2lfMWs5TjNicjVjTTBKazVWX0VwQ1p4YTQzalptUnRYbktzY0Y1TlUyMm95SlFuRzRSa1hnaHctOUZtUmFZSnJ0cENDSl9FRVFuQi1ZZjF0Y0FSS1NjSm9qT1piTU0?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 10:12:37 GMT",
+        "title": "India news: Rajya Sabha approves delimitation bill after fiery debate",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQlgxRk5GY0lfMlNaVVE0R1hSZ3QzV3Y5U1pEdFo0eWJLa1N4Z2xmVG9TbXhNY2RhenpkOWhJeFBua09VOWxJbVBTSm1NTnQ4UXM3UjIxM05zOVpxMWxoS09RYzhQZThrc3dYU2VrV2pST3lMSkx4RUZiWHVwY1V0eHE3aV9MZU9OLXpZMkdPRDZRVjg2TV9KS3lOYmJ3eWpyVl9sN2FnZw?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 12:54:47 GMT",
         "source": "DW.com"
       },
       {
-        "title": "Bulldozer at glacial lake: Kashmiris protest India building Himalayan road",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYzUwazhTSWNBUTBLUWFVeGFQeWxpRXFRMnpRQzJ3WmN4djRYRmJUMjczOVdaQ21SeWo5WFNoSjhueVdZWlhqSFhFQkVqYVFmaTdORG9mMnFucy1iYXJPRGNDaUV2Ump3VzhrVlZQdXFwRkluUEFoTUFNQ1BueGRSdVBPMmxkTWdFeEc0bHpVWlc2Nkpxa1ZTQUZHNGdmcDJHNV9PT1pibUlBcHFxM3I3MFE3eW7SAboBQVVfeXFMTVRFYVFveE02QnZVd2R0UVJHRTZsQjAxZHJ6WlZ0ZWlwVlBDcVRIeU54QUowTWYwc1ZldERmclkxUE85aWVPSVBJWHpaTEJaX0NVNUVhdUN5M2pEMHVoeUFjcTZNTURHR282YjR4Q29wemJhNC1yd1VmVW8xOUxYZWhpTVZRTl9fUVByQkdENXI4TjB6R1VmMnFFaHNsT0VQb3pmNU1vWFJBZHhWaEhFR2ZjbEkxYlQwdFZR?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 05:40:21 GMT",
-        "source": "Al Jazeera"
-      },
-      {
-        "title": "Gambhir's experiments with truth",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON0JMRC1nSTJkVTNtUWtwMk1vV3JCRWJqNnlmQjZXY2w3d3pzMGZBaG1CVjAyNDBRSVRwOURMX3VzMkoyUU5DUWY5RTJ4TVlnbVZMejBHLUZUMmJiSDdXdnBqbUdsRVpzSEZrU2hiV1ZmMk1Md3lEVkNCbU1VWjNQUVFVQlJGQ0pwLTlmay15T0Y1X2IxMUR4Q1dSanJuTkk4UGVVclphMk1vSExmMkoxUWM5NXFlZU1LRFBqV2sxNnRMeHFLZHZSOUtQSGJaUWI3eEJzR2VyNWppZ9IB6wFBVV95cUxQdjJkQ2YzdE9DOFB4NG1KZXJocnFqS3VxNVBYWVh5XzNaX01TUEFRd05fcmtaOTVPSU5qSHM1NWpPRWtZT2FQLXJjMEh5VUtiTXNOUjlxQnlsSXowd3FWOEZyWUN3UE5uYzFlZzdGR1BtRFpTMzJ2V2lZUHF4SDNjZFFHTDlfNHpOblZPSU1FVEp3c3dsRmJIZGZaUHc0MDN2Tlg5SXg2bXVWMWR5enZpdVhmUEtvMDdFZENDUUU0QmZjS25TalNlcTlueDVsanE5M2ZER3htZldEd0RKYkY3eDk2cmhJVjZrVlhV?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 07:23:00 GMT",
-        "source": "Cricinfo"
-      },
-      {
-        "title": "India-France defence cooperation deepens with technology transfer and joint production",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT2RzR2RXSjl5LWpPZW9YbW05NHRDWmJaTEJtZ2p6dTZUd3hEeVkxQ25QS1dGNHVWQllIWXBqMW5LQ2tFaU5HSkREZUNfYVN0alpnQ2ZLc0dEcWtaMTFsTTN4OEdrbWpjTEV3Vjg5NjhlaXBaV3NwTzU2YjBxSVc3eXNRU2FqOW5wR0JvblBDVzE5cFNoMXJrY05EQW1sQ3pNVXBLZ3NHRmxCUVZZcld5YUpR?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 08:29:17 GMT",
-        "source": "DD News"
-      },
-      {
-        "title": "South Africa Women vs India Women at Gqeberha, Only Test, 9-12 Dec 2026",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVFJfc3VBNzdwTXltcTZPTmkzbGRyTjhqU19UbEcwSzVrNnk5OUtfU25YNzlnTE9QRmNudnkzRmVFSUlTZndYN3NYb2M5Tk5nRjd2cUxJb2tfSVVFSUc4R1U5QkVQeGNPMGdxUlVaR0hab2N1N1UwOU9SRmRMR2RpRlRzM3h3YTgxRWRpVFJrTTcwbW93bXpQMw?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 10:19:06 GMT",
-        "source": "BCCI"
-      },
-      {
-        "title": "News On AIR | December 2, 2026 1:26 PM",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU2Yzd190bFFDX3NtRnFaY01DblFXQ1hvandZeks4S0JuYW5lOXI0NkZZSUduZFlIM3NXRUp4LWR3OGhtNUl4Sl9pWTc1YUFCNXRzUzBERUFLUk53ajZpTDlUM2wtdEZ4b0R2RFloalFoVTdENHlPQjVyLW5hcFVrNGdHZ0ZTUTRGbHM0ekVkYUxJbThEa3g3Tzh2S0ZnT2tNWGJqSF9WM2lBc0dOQVU4enlLY0JqSks1WXZBbDVZbzdBYlFkY3ZhdlhXYW8?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 07:56:00 GMT",
+        "title": "India joins 24 countries in global initiative on 6G technology | Akashvani News",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObjY4NnRCMUVMSXlxeDVpbmdWTC1kZktvakxQSkNpUDBpVEFlOG1PdVAwcmhmMzR1MjEwcDRpYTluaDczV1VvYWpvNm9DUE5YSV9YaXUxSDR4Wmg0WDYyUkZSX2pHRGlpSTNIaVhaUGRqaE5lblhYTHJxOW1ySWpjQl9ncERtd29NQ2tzNWFPVGs0dw?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 13:16:08 GMT",
         "source": "News On AIR"
       },
       {
-        "title": "India’s lower house passes divisive bill to increase number of MPs and redraw political map",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVElWQlphMHVsT2pxcXJpd1Z4SXpzajBJNVE1TzJQRC1uTTNZZ0ROMXlWYlpUeDM2bGlUQTJIQl9nZU5Fc2RMNWFweFdHUVc3MnB5dTUxX0JSQ01DbEdBY2ltQWJnNGp6OXUwNlJNNlVlNTViSUNEM2MyVmc1LVhBMlFOdDN6QTV0dklBcUczcDBSUVhEb19Bc0NTN195MGhTWnJSVkFHZjZpZlZLUXc?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 02:30:00 GMT",
-        "source": "The Guardian"
+        "title": "India bans sugar exports with immediate effect until September 2026",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN0hDSEY1Ml9mQ3NPb2c1eDNrWEN0cVEtTzNhUU50b0xPZEdjeUdZU2kzWUUyVzJSYmZKQ2Jfc0k2Ml9lUEs4NHgyYno1UnFudC1wR3p2UmlwN2dEOGZkYkdXY0o3TGRHb0xBTjZ0a01zR2lobGxDbFc5bi1aeENVZklJby1BdlhGaHF1QUZmU1NQcmUteXVkUA?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 06:31:54 GMT",
+        "source": "DD News"
       },
       {
-        "title": "VERY VERY IMPORTANT NEWS RECEIVED FROM DIRECTOR PUBLIC RELATIONS SHIMLA FOCUSING CM THAKUR SUKHVINDER SINGH AND HIS ASSOCIATES -PART-2",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZmNyUlF6a3N1U1ZDaGJwdXVYMDVsZ2tZNHgxSE1UYy1tWjB6YlV4MTZlWDg2QjdyMjZiUXJPejlRcjRoT1phYV9EQUFaby02RTV2VG0yU2owektySEJyVF9LWmd4S2lOT1hnZjVDUFdIWTd5Um9JLTlOQ3kxLU96b1NiM2FUeXVoTEZESUhTTnVHR0ozdTBIUVd5TmV2b1dEbmhNQVZfMk9WdnFUcWppVkhXZGFidnplamlkSEVYVkNJU3F1NUFTeXdxdWlGSG9LRE1BalVXWTlLM0FOLVcyRlRDOUs?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 10:19:14 GMT",
+        "title": "Sri Lanka name white-ball squads for India tour",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMExjdm92d3doMWNkZWp3U2xUY3V2UWV6YTlRelg1QmluQUJnRTgzYlRVYng1Z09OUW9haGFJUDBRdWdEa0FDOUIyNjE1V2lVLVBNcEEzNGNLVFoyQkdTRDMta2lIUzlvV1hPX05rVlU1bmtmT2E0VGdjNVBwaVBFakNUa2ZBSTA?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 10:37:30 GMT",
+        "source": "ICC"
+      },
+      {
+        "title": "Chandigarh police brief of cases dated-03.12.2026",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWFFud21aSElJdFFucGRHRV9Sd0lxTTZBTXdwQ3VDTENaTjJTTWxhYmE5VzdpQWlidUdHUXcwNmdnTUZiRWl4a3FmU21Nemg1RDAtYmpja2NOSTMxREhHVkJ0Wm41NVhMMVpMcXF6ZDRIUm13MTcxNkJ3YlhxMFEtVEdYTnhYT3JrUm1QWTgtUk5ONF9CVVNYeWpCaVZsQQ?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 12:04:11 GMT",
+        "source": ":: India News Calling ::"
+      },
+      {
+        "title": "Amit Shah Outlines Three-Year Roadmap to Make India Drug-Free by 2029",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnM3S0QyYk5Od1puT0tHbENuYlFhdjZmMVRzSkFXSUJpY21mTHotRUh4Q0t2NFlxNVAxWE90X0I0OXhMUC01N3I2OW9hVmhOS0N4SHo5NzZCR3M0ZmhCdGM0S2lYaDdyWXlXUTc1cFB4Zl9FUlNZeVQxNEdHaGpwcERfX2pFT2dBUkl4TXM4WEZPRXF4RDBNTVBFdw?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 12:40:43 GMT",
+        "source": "News On AIR"
+      },
+      {
+        "title": "India Post to launch ‘24 Speed Post’ for next-day guaranteed delivery in six major cities",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdndLOF9FeWQzcTA1VHV5M0FtVHQ2Z1lKaHRnbWVTQWhZRXZuODJUVmRRY0JWNmt6NzR1NGl5cHlzanF1eGdOaFhpR0NjWFBqNGoycG9feDhBczZMaDZwOHg5MGM4Qllra0lZMXotSEtIV1lzQURWMmpZZjlQR0ExSXpoYkZNVFAwQ0doZDlOTkZVbzgzRmlQZmNscHI5R3N2YVRNRVowb182WmpMQldGYjMyYw?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 06:30:29 GMT",
+        "source": "DD News"
+      },
+      {
+        "title": "NEWS RECEIVED FROM SH ANIL VIJ HARYANA MINISTER FOR ENERGY, TRANSPORT AND LABOUR",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPLTlreWRoeW45VVdxWGNJcGp2bmhpYl9scFB1NW5iSFpycllWR2hZc1pGbjh1cHh6aUFheEwyeFVHMHZaNkNvTjJnSHlfU3hrMUZ1UWMwa1JrRFo1OVZCbDFDRXRVVmQ3SlBRSmJaalNxci1salhoX0hwTGxxcVZsYzU1S3lZUlY3WWJYcnNWZ1JLcTJGd0FoR3hLMzZackg5MFZhai04ZThKYno0V2dnODZnellSc0thNEoxb2RnMGdKczR4ak5zRQ?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 10:22:12 GMT",
         "source": ":: India News Calling ::"
       }
     ],
-    "ai": [
-      {
-        "title": "AI is invading the real world one restaurant menu, crochet pattern, and book at a time",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb3NUMjdBUHRlWkt1X014YTM5cDlQV1hQVTBMYkZFTVBIRUpwekhVLUdlbXpSNlIwT0ktOVZBZ205X0VHNnVYTVZhOGFjYmNhUGkydndrU0phQzU3R3lvbWZEMVc5cFlLU19JdXYzbHdPc2I0RjdBZTBsNG9OUFc5UFZjcGMzdndRRFR1Uk56REtZZ181X3FRQktlYjV1QQ?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 10:13:00 GMT",
-        "source": "Business Insider"
-      },
-      {
-        "title": "10 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong, Nexos AI and 5 More Ranked",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUTDJpQUMyN0J3d01wS0Q0emh0SDJSVldrbDNUY2pXSEUzMFd6RmN6MGJ1N2hwcG1UcTZLalRCVldLVTJqSVlXVUhCSVVvYncyMDlwTmNRVHVGTVJDXzAyYjJYYUhNY0dqZ2hQedIBbEFVX3lxTFBUTDJpQUMyN0J3d01wS0Q0emh0SDJSVldrbDNUY2pXSEUzMFd6RmN6MGJ1N2hwcG1UcTZLalRCVldLVTJqSVlXVUhCSVVvYncyMDlwTmNRVHVGTVJDXzAyYjJYYUhNY0dqZ2hQeQ?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 04:34:56 GMT",
-        "source": "MarkTechPost"
-      },
-      {
-        "title": "HSBC, Deutsche Bank, and 180 other banks targeted by AI-powered malware",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUVwbFVJckFlQUFFbkpMRm16TXVfTzFVYVlQTEVxd2pRSjB4Q2FIc2xtZ0g1N2U3blRlU193RTlCX3pDV3c2VklESGFkWVNpVkhJV0NEWmhRblhSdDBONW9ERkdpY1FXMVY5Q01KcDFVS2xBaXNGLThheXhPWDJxbDdBUUNhTnpCOF9pR01WOWQxWi1oQ1VGTENMb1piQWNrZ1VaLUE2Yi1rd1hrUmdrZFdJeHJUQzluVkdDOVdn?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 05:10:01 GMT",
-        "source": "Escudo Digital"
-      },
-      {
-        "title": "AI Chatbots Linked to Higher Depression and Anxiety Symptoms as Young Adults Turn to ChatGPT, Gemini",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSng3cnRMeHI4TmlrQnl4WHJNY2l6RkQtZ0hMMVlxQnE2cVd5TUpURGN3TUo5a2hHeUpzQ3hRcTRLaWVnTkkxZVM2OGd6MDcweVc5RTR0QkhCY05JY0l0RGN2UTQ4blc0YUpVZGRjcFRUOGxRXzZVMWhXRlBZMUdQR2dBZ2pMZ1Q0SVhXYjkydFNPeVB5MXRzc1REb1l1Uy1wMjF5RUdUc29CYXJ5V24zcVk4SzM4NXVuc083X0JjMGNjcGlyclRXV2FHeUFKRmZFNV9hMVdJZ18?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 07:55:27 GMT",
-        "source": "Tech Times"
-      },
-      {
-        "title": "Grok vs Claude: Which AI Is Actually Better in 2026?",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5DaThzMUVFYzI0VVVmcW51dWp4bzFQUUN6bF9JcFVSc1dtM2tXXzR2WWRnRDFZeHdtUFJtVkdDN2ZONFJhVTVFY1A0NA?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 18:28:37 GMT",
-        "source": "Fello AI"
-      },
-      {
-        "title": "GPT-4 outperforms ophthalmology residents in summarizing complex corneal cases",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaldibmlSMkNnX0hjZ3J1RDhKYlFBZW5HNF9fUDQ2aU45aGMzU0tPX3BhVzB1VkxWWHJkTXh6SlF0dVNWbmljemp6TEctc2ZSeFNpa1VIOWNpOFhZdjVURERiQUk3ZUNGaGJBdFF6YWZhQjZsc2F2YzEzWEpDeUFIaFhEaGlCaUFuTDMtWV9TbXZUeWM3UXRFVV9nUkVQWGNjcDl3UzRZdTJ6X0tuZUFRZ3ltQzRGZXFEanc?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 11:06:21 GMT",
-        "source": "Ophthalmology Times"
-      },
-      {
-        "title": "Fincher, Morissette, and Atwood Criticized for Their Use of AI",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTUp5N1dydzR1MmhLZ1hwSFFTenUyMmx6NHZQS19VcGJCNjVlS3R6YUJFMUNoQ0NlVlpkMVpmZHlSR2FZTmRLVTZlWXVCa1k0eHBJbC1VZUY2RWh2cHdLaVBqbjhXMV9FSDlMVS14Qm5CT21TaVR3ekhEemY0b09HaW1GQVdZWlZyRWpVclhING9vMEM2M3lPbkRn?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 18:23:12 GMT",
-        "source": "Brief IA"
-      },
-      {
-        "title": "Here's How AI Can Help (and Hurt) Crypto Security",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbElYOVZLUy1BN25WQXE5eWNsZXRsc01iQlQ2RlQ3c3VpWkZsR0JvdEl2Z2F6Yi1Ec0hmdFp3eGNHR18tQUxsU0d0UDZpNjFHM191QjB0dUw1VGtJb1JMcUl5MFNhX21SVU1xaDk3SjZPWXhMOHZfQ0hqZXlxTDRyT3dXSzQ?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 18:39:55 GMT",
-        "source": "CoinMarketCap"
-      }
-    ],
+    "ai": [],
     "markets": [
-      {
-        "title": "Sensex crashes 1,000 points: Why is the stock market falling today?",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOVl4WVBQZVZzcDVCZDdmQ3Q0N2dOSW43Ty1lZ0ZrTW1CYjJCQnZKNWRLYnltMEVDamVKOVF0N2VBWGhIdDdJa3FFZFh3Qlh6bWlzZUc5RTRvU2lwa1hzUFZaZkFqR0xpbDlTVG1SQ2dnNDI2b0FBdkJBQ2E3QnpkVDZxUjZ5Q0ozUlRXZ1ZEZVRiOXREaWY0b2wxemM1SjVXVkNPbUZJNzR4SDlwaHU2UnpLY2ZodEZOWHUzQ2ZZU0E1YUlYRGRqTjBBMmhVM2NSdlB1Ukc5ZVVpRFnSAeABQVVfeXFMT3c1Q0IyM3FmZ2dVd3Y1ckQ0ZmFkWGRfekY3blpBdUs3YkRCMHVHcWhQbXkwMndWWjhmZXJ6UU1rbWdJam9WTHlDak5SSDBUbkZyTzdfbUlISzNQU1hSdlpUSDNBWUlzSk12aVlEbWx4Tmd4VjZ6a1NiQnpaQnVoZXB0cjFWMU5Rc0pZa2R4WXYtazhzLUdrRk5TMzBPNWVLLVQtU01pbHdiTHcyT25QNTB0azJlV0VYRUVDb2pjcU1TSmoxci1SNGtKZWlCM1dPWEozaWF0NEx3c09uUGppTjU?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 04:51:22 GMT",
-        "source": "India Today"
-      },
       {
         "title": "NIFTY 50 (^NSEI) charts, data and news",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzMDFPYmQwMHZmVkNqVkJEMWtweEQ5TmRPaVFhaDVOWV9jd0dkbGZ4TUFZLTVkY2U2ZElNUWx1czJqVEhPT09Vd19taTRJd0FPbXo2RGdn?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 15:08:59 GMT",
+        "pubDate": "Thu, 03 Dec 2026 08:21:07 GMT",
         "source": "Yahoo Finance Singapore"
-      },
-      {
-        "title": "Sensex plunges over 1,200 points, Nifty slips below 25,600; what's behind today's sell-off?",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONFVMc1Fub3ZqSjZtc0JBd0NfMDloVGlQTmltRThFMjMtZjExd1BkaGdhVmZGTkVWV3FTWDY4NDk4Y2J5aEgxaU9qYWx1dkRTTC11azZrdjhIOUwwbWNGVndlblV4bmhja0lobTV0T19yZGJqaEJJSVJ6dmYya0pWWXlDbVd6WWlJaVNKUXZGSExXREstc2NCU08yNUhiTDBlZDNVNW5zUG9fM1VXMHhqWmt4TGNPS2xNLVJLN0RwX19nMkJ5RENlNXVEaEdxVTJjNlFPadIB1AFBVV95cUxONFVMc1Fub3ZqSjZtc0JBd0NfMDloVGlQTmltRThFMjMtZjExd1BkaGdhVmZGTkVWV3FTWDY4NDk4Y2J5aEgxaU9qYWx1dkRTTC11azZrdjhIOUwwbWNGVndlblV4bmhja0lobTV0T19yZGJqaEJJSVJ6dmYya0pWWXlDbVd6WWlJaVNKUXZGSExXREstc2NCU08yNUhiTDBlZDNVNW5zUG9fM1VXMHhqWmt4TGNPS2xNLVJLN0RwX19nMkJ5RENlNXVEaEdxVTJjNlFPaQ?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 05:39:44 GMT",
-        "source": "Fortune India"
       },
       {
         "title": "NIFTY 50 (^NSEI) Charts, Data & News - Yahoo Finance",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaWUxfVUV0cDBxOVRpSU5GNWhWbTlrQTNvNUdSSXZBcVBJTE56cEhsLTZzbmQ0T0w1SVVtUzREczdFYm54VXlDU0RLSFVmZGowWHVvNzJ3?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 14:45:19 GMT",
+        "pubDate": "Thu, 03 Dec 2026 08:41:12 GMT",
         "source": "Yahoo! Finance Canada"
+      },
+      {
+        "title": "Share Market Today: Nifty 50, Bank Nifty | Dec 03, 2026",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMHVMOVZBTUtUSkgtVDFnSUwzY1kwYWl2TWhOejA4RUgzdThMbFp3OUE0V2w2aUEzbk5CVXZNV2szR2VqeUlINXU3aHd2NEdWSVdHeFZNallPNWxFdzU1LVV1WVI3YjdWZ05iWEJxaXdRbnUyaXV2NmZsVS1OSHpwcVMwcF81UFd0Z2ctZjdvT3U4S3FQeEhDVHlhT0Q0d0d2dF8zSVk5VHltMTNZMnMyZERPMzg2Q1RUM01TaUxfYm40QlZ0N3VkbWZxSE51TEVtYk1hUG5BanFoeExHV3c?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 11:17:32 GMT",
+        "source": "Liquide Blog"
+      },
+      {
+        "title": "Indergiri Finance Limited to open Rs 9.74 crore rights issue",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdkJydXZiQUw2MkRndUlIeDNoMlkyUGx0djJOM0lndmRnVU1aaE5LRjNPMzdHak10WW0tcEdvV05CTm5GZlFhZG42WTZuQ3NPYXdWYXdhMDJLWFI4OG5JaGNkZml1U0l0ZmltTjZBMFZvQXhrZHV4Tm5QZ29pb0lXNHQ5WXF6cVZwb2FHclROMmVTM3FCZEhRVVExN3BiN1dEV09tb1dNTllDdzZTaXllcnZ3aVlQbmc?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 09:18:47 GMT",
+        "source": "Multibagg AI"
       },
       {
         "title": "NIFTY 50 (^NSEI) charts, data and news",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VSWd5SGVoUHpIbURLTFNBTnBjWjhlSU9tVVdmN29rRnNWZEZaeWVsSGdPd1JaMGxOaFQ2dHoxenVHUUtKNzJ1S1dINWJNWWZkMnNCSFhB?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 14:42:34 GMT",
+        "pubDate": "Thu, 03 Dec 2026 08:32:02 GMT",
         "source": "Yahoo Finance Australia"
       },
       {
-        "title": "NIFTY 50 (^NSEI) charts, data and news",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yWGlER0luektFOVZJNDJXOU9Sd2g2cGpiRUdfcXJnTlNuZjJGT1I5cGdvYnJyMlJjOWd4VWp6MlBsY3hMUDlwTW5zRlgyMTl2N1l6dzlB?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 15:22:16 GMT",
-        "source": "Yahoo Finance UK"
+        "title": "Stock Market Update 3 December 2026: Sensex, Nifty 50 Pare Early Gains to Trade Lower in Early Trading",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON1UxQWFTbW9CQmNvQzNSXzE5dEtVNExWQWpxUGx5X0xTemtQbllLdU5EYllvOFhCMzkzZEFOSWYxMkdtYlhlLXdWYi1xemhoS013ZnZtTDBpb2hGd0JKQVhIeHRob2Rpa1FKall4c0NVWXlNRHBNLUc4UFd2SS1sQXFPcVZQaGVSOXNBQ0hZckNsa2VfbFE?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 04:20:56 GMT",
+        "source": "Kotak Neo"
       },
       {
-        "title": "Stock markets trade marginally higher after US Fed rate hike; NSE IPO in focus",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcjhEMjNJeEx2ckRNZnFTcEFOSFpQTjhwY21Pc0dEOGJ3dGNBVk5UZjkwYzBNbVFyNVpKUjBjNFAxa2E2ZlZ1SU9KcnlnaWM0ZTRkVVpDaXphaGJDMjUzNjB6YWpCR29yWjl3U2xjMUhhbk45MkxWaWMzTmN4RFBaSFM3SFhydzhxS05kT095dG9fVWQzc1ZCNllVZXFqWDhzVkwxajF3?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 08:31:05 GMT",
-        "source": "DD News"
+        "title": "Smaller banks under pressure ahead of RBI Policy; CUB, DCB, slide up to 6%",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb0RMeHNSUllrV3VaQzFmNVh1Mzh2bktDZmVIVGd0bkRWUmthaVI4SVY1b1NoSjJQd2ZHN0E3LXdPUnVKZ1hIZU5fNS1raTUwNTI2UmNtWTFMYmVfTGJYMjlKWEZuTTFIalhuX3ZwQVNPUUk5NEFjRFY5VF9JaHdIdW4xNFVmb0tOZXRQcjZHODFVSzNkQXJITFRYTmRpZWo5d2pDRGVoZEFiMzVKb1NPTDk5N0VTalNNa3o0NnY5Q3hkWVU5RTRtaDFOR1lpWVdSNGVCdUowM3HSAd4BQVVfeXFMTkRTTUIweHVPR0p1dk4tTEVhNHEzOHJkVnR6VFBGeTJZekpfVVI4NmZNVEp6cWRFb08zMTlIUFUza19qemVYR0RfWUU2RWlNa3VCVlJ4aVBBem9CVC1WMXJTMW9LN1FQSzh1Qm1XM3kwekttT3J5R3pyakJtR0FXYkFUdlFWaERmMkFCb1VrS1NYQllSMDZmZ1lTcy1zdzA1TWlKTG5NdExwdXZfVnVqSW5WdTZDT0tSd0VXSm4xTE9tVkt2NTJnMjJ4V2hZTVA1N0FJSE5US3ZTSnRoWU1n?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 07:55:36 GMT",
+        "source": "Business Standard"
       },
       {
-        "title": "GIFT Nifty falls over 150 pts, signals weak start for Sensex, Nifty; crude oil surges, RBI policy in focus",
-        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQzBhMHp1bGprd3VxZHFMUUNQWERUdGV6YnZuWEZfdEozaFZ4X0xEQ055RGJheGJybU5vX3Uzb1NSRlhQdng2dDBIMnV5eVAzelI2cmEtTjdzTUYtYWhWSkd6eVVFNi1ZWVZsYlo1alBXbTJTQUdUS3pZcGFXWEVVWHYxWGRhV3l1NGhjdEZjUHR0WTVtWUtXcnJIb2JLUGNoTW5pdGExNk4yQm8yMmNjNFpOTG9wWU1qWlhZTjBfdjBZeGttSU1GTDhwdGtBVkxDa2VfS2NjSk56U2ljcE1oYTBDOXBNSnN0anAtUGxDejlrSnZIZVA0ZXNmSDF4bUpa0gGAAkFVX3lxTE5DMGEwenVsamt3dXFkcUxRQ1BYRFR0ZXpidm5YRl90SjNoVnhfTERDTnlEYmF4YnJtTm9fdTNvU1JGWFB2eDZ0MEgydXl5UDN6UjZyYS1ON3NNRi1haFZKR3p5VUU2LVlZVmxiWjVqUFdtMlNBR1RLellwYVdYRVVYdjFYZGFXeXU0aGN0RmNQdHRZNW1ZS1dyckhvYktQY2hNbml0YTE2TjJCbzIyY2M0Wk5Mb3BZTWpaWFlOMF92MFl4a21JTUZMOHB0a0FWTENrZV9LY2NKTnpTaWNwTWhhMEM5cE1Kc3RqcC1QbEN6OWtKdkhlUDRlc2ZIMXhtSlo?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 02:52:01 GMT",
-        "source": "Moneycontrol.com"
+        "title": "Sensex jumps over 500 pts in early trade, Nifty tops 25,800 amid sustained FII inflows",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWW1TUkF1TFV5WFM4TE4yU0VjU280YU9vUng1N21wbGJ6eVBuMHBDYWk5SHdmWHQzQTE1c1A4NFNaUlFNOUQ1YnYtU3pTV1d0N0hfdjZVUVlvN2RaUWx3VGZrbjJKSUllZnUwNV9GMHgtcjhxb3RjWTV1Uk9PTHhtY29fZ2VYNW1vbGhKR09LX2paMUJzYmZFVlpob1h6cmVyNzR6U0FDRDdxNnE3aHJpWjk4WEN5MkN6Vm1Md2F5S2FGbW15dVBXNmJ2N3pfR1BRcm8xbWFjb0ZvQ0NCNUHSAeMBQVVfeXFMUHY4NFZpUTQwLTJERjlHYzVZRUhRVVo3NlZqT0l2LVY4THB1YmRFWUNob2M3WHdfelJyTjRSS1lORVUxamg4anY2azVoR2NDYTMxUjA2LWRXOTF5R0RNbEVqMU1sTWdnLUtaSFFKd283WjFjMDRZYnhQcGtWaTFGeWpySThkY1ZrNzlrMVJTb3VWa1RzNEY2ODZjX21pVjcwREtJUTJSWnE4VHplV3FldGdvU3ZwX2NyNzBEQUppSW8wS2tGTHJWWU5UZzBmYzB5SGZVQWlNSE5YZW9JeTYzbDQ4Tm8?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 04:43:06 GMT",
+        "source": "bfsi.economictimes.indiatimes.com"
       }
     ]
   }
