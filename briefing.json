@@ -1,68 +1,74 @@
 {
   "date": "December 13, 2026",
-  "timestamp": "01:56 AM IST",
+  "timestamp": "02:27 PM IST",
   "sections": {
     "world": [
       {
-        "title": "India condemns Pakistan at UNSC for blocking Afghanistan’s access to international ports",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUldNLW9ITjRIRHpTQkxOUTJKM2kyQ0YzR3FTVkZDUXdSeVFvU1JKeVdBWXBxUGp2MnVGZHp0OWtiV3otR3JvU0otQXh2eGNGQS1CVzFYa01YN2RWSm05NXhnTFVxS1B5NERWelJrSF9NWkk4SFVpQ0dlaEFneHZFakZkanhqWFJBRGF3dEZZNjVlbGU4LVc2bVExQmxyd3dvMGpsVWdWbWNieTlyZUc4dFBINA?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 14:58:09 GMT",
-        "source": "News On AIR"
-      },
-      {
-        "title": "EU Council Authorises Signing of India-EU FTA Ahead of PM Modi’s Visit, Pact Hailed as ‘Mother of All Deals’",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdDQ0SHdna1ZfajJiNmJPUmJ3V0tNTmlES0NKSXEzWXZOcFdyRVI3RWFwX18ycmFQRGdldXlQZGJPVHUzUkZvUFN0VXp1dmZnU1VLdWl1b2cxRFN3ZzI0ZzdXbXpCVVBGbE9xR3lCTWhuajdkdVZIZFlDNlRpaFlSN095ZGFjMU0tQjl4MkpOT0hFb25IMDU0eDVjZVlOWUxfdEgta1VZdnlOUjFPdGxQeHFFOEhkcTE0TGZlbVl4NF9NVHUwYnJ0UHJB?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 15:22:46 GMT",
-        "source": "DD News"
-      },
-      {
-        "title": "How Canada's Carney and India's Modi are mending ruptured ties",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rNlRaSTl1Wmx6ZGdwaGUwTElmbnlKaWE5dTRqTUVoTWliZHVBelhpalNMTkNoZllsWEhzR2ozYkRlQ1hhTmNPSXN3VHJISzBPNFQ3LUxUeEVGdms?oc=5",
-        "pubDate": "Fri, 11 Dec 2026 23:37:14 GMT",
-        "source": "BBC"
-      },
-      {
-        "title": "NEWS RECEIVED FROM PUNJAB STATE UNDER THE LEADERSHIP OF C.M.SH.BHAGWANT SINGH MANN AND OTHER NEWS -EXCLUSIVE",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUVJEMHVxTnA2c0VFVEJsU3Y0WVpReFktSXUySXh0WXg0bkVLOTJqNVl2eVlHNlJMLUJCLTZTR2U0RFR0LUdjNzR6dy1YVHVIRk9IUWlGVmw2V19VZ2FLSlg1ODJTNkVBRGdnQzFhRGI5NjlXZ2U1OHpvZkFvVFpoa2wxc3o2VXUzdW9NTlI4Q1ZNLVZMYnlGS3RINGdNRk5IMTlfOWVlbFhMWkVKVWg3Q05aVmNiQm9KYW5hVkpQTER1NUxtazB5MUFXdzhiTmd3WHdBaG15cm9BcDdaX29z?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 14:54:20 GMT",
-        "source": ":: India News Calling ::"
-      },
-      {
-        "title": "India’s Modi faces Sikh protesters at Toronto rally",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcldvQmNBYjdOMG5QNXdzZUJYcElKNTU0QVE3N3ptbDdjcXZXbVVTTkhmVGFnNV9SbW9xTF9OYWZRY0U4cnhONFpNdkxBaEVLUFpkUElxaDJEek9iLU1JRDgxeEFfX3JHVGx1SGxTOGNlS0tlYnoyVmE1UnAwUmtybE4zdFpsdEN6dEk3N0N0cm1UTHJLdnFQXzNPbmp6clFmNjVVZ9IBqgFBVV95cUxNNjF3VWxoYnd2UnJVYU03OF9JZHVmenZZbEU0Zm9xanlyajQ2dExhNW14bmxDb01YbHlpUzZLbmJBYk5YLXNhYjI2R2lvbU0yMnNZSzJwNFhRcXFPSTFEd0lNM2lGY2ZCbFBMS0F0U245TzR4RFFBdHpVVTBqbWpiOHg5VWFmNFVQdHlvd3Q5S2pTZDFxckZzNDkzTVhlVUhXeTJHbzlkNFJfdw?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 06:51:28 GMT",
+        "title": "Escaped tiger captured in India after eight-day search",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON2ZfclpqZ0FVem5EbGFNSmg0cVYyWXgzMDRfUzhTWFJUTV9FYXFPdEY0WmRNcXNoZGN2X0xsdjNWTE9yRWh2Wm5sS1FURDNVUmlRZld4YUFESlJFQlFmSjg3SzJMd2NEbVY1b1pkNUc0d2NZcHFIWlluVVNBbElQYUFkTER3S200bFpKdWp6VENLWmhXSlVHZGFtNk3SAaIBQVVfeXFMTXlwZ1B2QXp1MWtpRm1xamhDbzFic3VqeVVXd3RIVnJaVTZXZkFJa19xVEx3MHpndWNCNTY2ajE0WUFoc0xjRHF3Vktha0ozMVFSQU56dGY1Q2pqcTVPbmlhVzRfUDF2dHhTUWttQ1lYbTdMbmQ4U2l3Wl9rMGt2b09PZ1o1QVhOVkk2UFVtR2V1YUNJVE5Kdi1RUUpKLWhGblVn?oc=5",
+        "pubDate": "Sun, 13 Dec 2026 07:09:26 GMT",
         "source": "Al Jazeera"
       },
       {
-        "title": "Narendra Modi praises ‘new momentum’ in India-Canada ties during stadium speech to thousands",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbGZpTEFpaFNEaUFjUUtiemJBUVl4YU4yN29rTDI3c3BqT0UxbUc2bGtFUU1TTXJFZkhITmtIblhxZmoyZFBucWE5ampTcGJ5VXN4S09jdXU0dkhGVFhSbHB2X1I4MUo0RFNKdTU1cjE5ZWp0R0FBQkZ1ZzVyd1dUT3Y0bDBnTU9XcEt5VXNaVnRRYXROQjAwYnF0VjNKS0pLNmlyQ1pqSGhtRmd5eDdKYTNHMWZoNDlrc2pIbEREaXVGNDcxamxtdkN1MWRZZ0tPR1E?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 08:06:35 GMT",
-        "source": "The Guardian"
-      },
-      {
-        "title": "\"India-US Trade Deal News Could Come Soon\": US Envoy Sergio Gor To NDTV",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT21aZTg1QjFZbUFaMzBwRnJoZC1qWHNvaHlQSVJyX3FQZGRoNVpLZDEwYXRxRm55Ym5TMGUtNm1aNlJrQkpKaWxkUHBPZi14cHdySF9jNGxuMklRelc5b3Y1M083YUJfcFBuVi1FWGctQ3RPNUdEZ0R5clYwdXE3U0ZxU0lBajN5YzJYNVkxcEs5OFo1ejk1a2Q2Vm1PSkFJVVYyTlNFOUVRc09HV3fSAbYBQVVfeXFMUDdpMkJFclA1cDg2dXdMdzJjdVdVQ2l1MHc0dFR0X3lSYk9xWG0yYkV4UE5yYmVCMHk2M1lXYUtzNFN5YnhQQlNMWlhoNnYwd2lxNWNpbnB5STQ2NjBoa2lKVHhITjVDTHp2aXRTWmxVNEtjSzk0MTNSWjcwb2M0MzQwd3dyanVkcWlBemRKRTdGdFAyZUxmbjN6Ymk2MkI4ZlE0a1l2T1BEaXZmS2JRUUlOSF84OEE?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 17:16:00 GMT",
-        "source": "NDTV"
-      },
-      {
-        "title": "Why is India’s Modi visiting Canada for the first time in a decade?",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53dFpldklreHR4N1dta252WEZPZWdtTjJmRUV3VkQ3SU05cXozcnJMWV90SlNyM3RwcmJMNXdUQU1VV2JacXE1R2VjanhPdzJpeGozLXY5MEU?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 03:06:55 GMT",
+        "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CdzJjSTZNSzcyQTlvWTgydzhOZ2k0c21KamhvSzFHSkoxcW5VTlEyYW1kbG1EZS1DY2IzQ0xlS1A0YXdwN1pSOVRwcVFvbnZzUlNGNzFVOEZ1OWs?oc=5",
+        "pubDate": "Sun, 13 Dec 2026 03:36:30 GMT",
         "source": "BBC"
+      },
+      {
+        "title": "Canada, India clinch trade deal with farm tariff concessions, investment pledges",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
+        "pubDate": "Sun, 13 Dec 2026 08:16:21 GMT",
+        "source": "Reuters"
+      },
+      {
+        "title": "Cabinet approves India-Myanmar Coastal Shipping Agreement to boost maritime connectivity and bilateral trade",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZ1lKLW0wWVBrUkJ5bFlZN1VoM3hGeF9yMkJGYVRZellfWV9KSTNvSDE5NHhCQTFBSE92QXBmVUEzd1p6M2RjSGZtUnRBRVZtc0xwYk1uRzJNb3lkS1pKaGtrZFVOd2NQNG1YX0pFOFk4SzVkMjNKak9tSzMwQW91TXJFUFlveDJxdXFSQzF0blp5ekVZOUpycE9Td2NKT3h2TjhnUXQtRlZuVkhleGpma0pMSW9UNkpXcGJic2lEV2pGMlg4bGNHX3ZMMnpKcWM?oc=5",
+        "pubDate": "Sun, 13 Dec 2026 06:17:05 GMT",
+        "source": "News On AIR"
+      },
+      {
+        "title": "India-Canada CEPA to Eliminate Tariffs on 97.77% of Canadian Tariff Lines, Boost Bilateral Trade",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOblR5UkVlYU5CYU5iLUd5Skd2bnhxZ1NTc1U1T2NFbU43eElTak55TVNBT1VHS0V6MXR6Z0F4WFliakF5QUI2eEVMT2Q0Zk5idHRqdU43S0I1Q3pVWW9RZHlMdnU5dnNNVGRhQWN3R0twbUdxckdyVFNpN3kxMF8ySnlnWXItOTVLT2RMeTdJZmxsRUI5OEpQVnNaMGl5OUgtWVE5VjhBQXQ5eXZTcG05WWY1bzNxejIycERkYg?oc=5",
+        "pubDate": "Sun, 13 Dec 2026 07:50:07 GMT",
+        "source": "DD News"
+      },
+      {
+        "title": "Meta restricts journalist Dilnawaz Pasha’s Facebook, Instagram accounts in India",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV2dtWGNDcUxwRmxmUVFXQ0ZqZ1F5UVk4QktUSFllbG02bGNZUkxHQWZjTVoyLWtSSFN2WERJT2lmT2hXSGVpdUpONXlSanhSU3BfLUlvU0JOX0MtME9NLVJvVDE2NkpzcTEtRDJMdkRMZ1NIa3ZsNHlYRjBPMEdSaEFSTDdJbTJtN0ladXdIdTlHRzlOZVFRam1weGtobmUzaGdkc3NGamRfSTFBeFl1bW1R?oc=5",
+        "pubDate": "Sun, 13 Dec 2026 08:32:39 GMT",
+        "source": "Alt News"
+      },
+      {
+        "title": "Escaped tiger recaptured alive in India after a week on loose",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PYWtDQTBuX042RjNGenA1WlFpb29aYjJPcUs5bDY0VjRhQUl2dDNxUThTYm9kakpoY005YllaLWFXZW5oaGtpZXFQVHZVdllkYmZ6dmZsMFZRVUU?oc=5",
+        "pubDate": "Sun, 13 Dec 2026 02:25:54 GMT",
+        "source": "BBC"
+      },
+      {
+        "title": "HM Amit Shah hails successful conclusion of India-Canada CEPA negotiations",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa01CQ1ZEMGU3RlhZLWhWMEJLa2pWQ3Q3dVNIeXM3Um5lRUYzTVpkbm5hMl8xUUVBSkhtaE10bjRNZ0dVTHZRTGF1ejhsb213QklkNG5CUEtYalZ6aGdoN2hwQXQ1bUpxSm42Si1XazB2RFdxRUxEQkt4eEVTaFpjRWgxUGZraEpiMVJfTHJvNG8zMDV1b3IwUWJuUmRRQW90X3c?oc=5",
+        "pubDate": "Sun, 13 Dec 2026 08:49:06 GMT",
+        "source": "News On AIR"
       }
     ],
     "ai": [
       {
-        "title": "Your Brain on ChatGPT: MIT EEG Study Explained",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TS0VfZ2NvUDlRU3h5M09LandKY0xCYjllZk04bVk4cWxfTC1TcEZTdlFzTlhpWlN3TFN3OElUWWZQZmZVTnY2RmlJcGZQc1p0UlBvdmxkcDE1Zms?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 04:54:57 GMT",
-        "source": "CASRAI"
+        "title": "GLM vs Claude, GPT, Gemini, Grok & DeepSeek (2026)",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiYXd1aUcxZzNvWkN5cTVRa1pUOVQ5SFUyRDdVQkNWSy01SWNFeHkwT1Z2Sl9iSnROZFRLMTE0aTBkWlg0MWxkTnFNbEk?oc=5",
+        "pubDate": "Sun, 13 Dec 2026 03:34:34 GMT",
+        "source": "Fello AI"
       },
       {
-        "title": "Gemini 4 Models Compared: Which One Do You Get?",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pRU9OQXBqbnlKQUFZRGt1cW1Jb1hTT1pHOGZJLXVGWnZsbTlZYmRNYkVCUlFqU0x4bmpUeVJ1U0FfR1VZY0ctWUNCT3pBaWpFVmtwY1dHUWY?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 17:11:27 GMT",
+        "title": "OpenAI: There Is No ChatGPT Without Copyrighted Content",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY3V0LUdqVkgyNFc2U29tMGhQT000c0l0X3YtRFo1NHZpZ0J6elh0ZDdqbkhYZE9SZ3BkZzFpY092dmJRY0RMb0lnNlZuQkVJLXlOdjBQcVZSSFpaUkgxamNNVzVwX2hjZnFfdlBVX1RqcV8zWFZaeEJFbmR0MWZRcWwtVUNheFhkRW56aDU4eWl3cURoTnpKQg?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 19:39:49 GMT",
+        "source": "Newser"
+      },
+      {
+        "title": "Claude vs Gemini vs ChatGPT: Which One Should You Actually Use?",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6Xzl2a2JLbkVPWFBreTY3MjZsenNIWV9qTGxncUY5dmJNZ2pVNGZCNzB4TUpnY0VUVkV4MTNQUnlNT21lWWItTVN6bEpuMUY5dEVUdWdKQXIwdE91?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 19:42:47 GMT",
         "source": "Fello AI"
       },
       {
@@ -72,84 +78,78 @@
         "source": "New York Post"
       },
       {
-        "title": "GPT 6.3 Astra Cuts Coding Costs",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00SkZjUnJEc1l5b0MtWUdDcEVBRjdVSXlOUTVKVUtaa0N4UzNlX3oybC12bFZNUmhpMFRoWENOaC1VTVYwVnZ1NHk0T1Q1a19fZ1Y4S2szYWgzdFFRUW94NUJkcTVtSzFzVi1TOHdnLUF1OTQ?oc=5",
-        "pubDate": "Fri, 11 Dec 2026 20:30:25 GMT",
-        "source": "App Developer Magazine"
+        "title": "Who is that knocking on my front door?",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9BcU8zVkZmNmZINGVkeHcwdkFiTGhpMWozbDNOM3FKaXg4dTVIMkpidWk3S0JOWnd6M2JJ?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 12:00:50 GMT",
+        "source": "Howl.Link"
       },
       {
-        "title": "Telangana To See Massive OpenAI Investment In AI Computing",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN1VjeXpmRGtobnpscWNwa1EtbHJZRU5JOV9tWVJaUmRPUURqY0JjZHI5SGxzWmlLeVNOcUJPcG5BZmkwZk1CQjc0MHFib1lxSXhxaE5iODMtVWstT3llMDNlZE82a1hBUU5FREhiV09JSldlM2gxbmFBOXVvSHU0eFpxQkdzUTlPWVFucUhmT09qY2xfMWVPRXRLcThVZEt3ZVJqbUh5SzlhVFkwLUJ5UtIBswFBVV95cUxOZUZ0eDRtV2ZNUmlRaGFfcTlLTzlFRWFjWkVaMnVXdlE5RjRwVjM1akVMOGVJY0FqSlEtTkk5M3lsd0xGMDZvTUpmWDNTUTczbHk3LWJKcERIMy1wQVM3U3BIOUdOUjh5WENval8zZDJVSmt2REJIUEhRNmdNczBXYlBVSUpDV2dkSUt4N3RRNUxwaFFIeFRiTTRMc3ZrMzg0aGFrYTdzSUM0RncyWU15aEItcw?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 11:52:03 GMT",
-        "source": "Rediff.com"
-      },
-      {
-        "title": "How to turn on Persistent mode in Codex with GPT-6.3 Astra",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaWt2OTF1Z0lrZDNOWEJwM2dZc0JxUTFBUGtzYlU3NWx3T3djWFpLU3o2eUxsVHdJVHFLNUsxMUFkZkVPaVZDVnJQQzcwbE91ZlBRUnRPejlQb0xSV2k5bXFLUGd0a1Y0elZpQmZHT19wX0doSThDaElDbHpudk9OVmxFcVc4ZVV4QklN?oc=5",
-        "pubDate": "Fri, 11 Dec 2026 21:34:55 GMT",
+        "title": "Can MedGemma 2 read a chest X-ray? We tested it on 20 real films",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONGIwRnUxM3JPTi1rUXJqZlhwV2FodUFTVFM3RTVfRnJNb1JmbzZ5QTEzdm45TldlMHpIMm94RkRjMUstY2lkenhGZXFqNlVyVjl3YmUyTnczcnN3VFVCTkt1XzBlODdGNzBBZXEyeXJEVzNLT3RiVTdMbDFyTFVOamZFdFNTY1BOZXlXN1FYWEwyS3p3R0E?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 22:18:10 GMT",
         "source": "Pasquale Pillitteri"
       },
       {
-        "title": "Wanna know what ChatGPT looks like? AI users asked bots to take a selfie — the results are wild",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNV1p6UkU1X3lDTUY3UVNLRFRBSm1yQmJENXVtaTZ2dnltWmI1QXRPbnJSajQ5T2ZOcnNKM2p0SmxWS3pUYVZZMWJSNk41cFE3aG1CZ05CM3Q5bG11VFk4UXVyVXlQb1E1ZkdjQUlVWVZ0RmtlalUyZEhoMnR2YkFYVEtIa290REtTVm0yV2s1MnVxOWFjRHdBRHhVXzJqRUVaNS1WTWczYXlabFJyRDExamNJU0lPVGFZY3c1QkpR?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 12:00:00 GMT",
-        "source": "New York Post"
+        "title": "Best Chinese AI Models in 2026: Ranked and Compared",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pWW1rZmFrbzltSVAtUG05clg3alk5TENRQTd5TmVmRWQwV0N4LVJmbXRqSWpQRnY0bGNncjlKVXpvcGpQczJOUVdrRDZFSUtNcnBkaTFB?oc=5",
+        "pubDate": "Sun, 13 Dec 2026 01:58:33 GMT",
+        "source": "Fello AI"
       },
       {
-        "title": "What people are building with GPT-6.3 Astra, from games to code",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWFlzRHdYckR0RTA2dWpsNmFpZ3lySVNjRDRwTVMxS092M2pZbmhfQVg4ejJNblY1VTVlUDhfRVFmcTB5QmFiTnAyaDZiZ2xrRzdmc2JhSjZQTE0xVUVreFhQeVJuQ3pZLVJ3MFdxX2Y3eFFpQ3dLNXZQcVRIMUswdWRqUXBVc2x2YlpJRExlZVo?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 07:36:42 GMT",
-        "source": "Pasquale Pillitteri"
+        "title": "Gemini 4 Models Compared: Which One Do You Get?",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pRU9OQXBqbnlKQUFZRGt1cW1Jb1hTT1pHOGZJLXVGWnZsbTlZYmRNYkVCUlFqU0x4bmpUeVJ1U0FfR1VZY0ctWUNCT3pBaWpFVmtwY1dHUWY?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 17:11:27 GMT",
+        "source": "Fello AI"
       }
     ],
     "markets": [
       {
-        "title": "Why Is the Stock Market Up Today? BSE Sensex Soars Over 700 Points; Nifty Over 25,900",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 01:28:37 GMT",
-        "source": "Kotak Neo"
+        "title": "Sensex opens in red, Nifty below 23,300 points",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1QQmVEZ3N0WlMxME9aTWhRNDRwLUhWYzRnRURYUzFfWXNRTDZVN2pxS2N3NDdQbUt0NksyNHNiS055Q3A2NGx2TXk4QW9MNEI5OGVwUl9heG5zVlBuM1VsRFc5MGhmOTdiUlBxSE43b1RaMjVaWWZMOFJn?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 18:38:15 GMT",
+        "source": "DD News"
       },
       {
-        "title": "IRCTC Share Price Today, IRCTC Stock Price Live NSE/BSE Updates",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZFpESmpra1p3STZRdmtybzhSYzc5aENGQU53TFVlaTVjbnNnZU9VSnh2Sml5SlhnNmlqLWVKMFRUUzM1bnpaRFlKS05YY1FrN1JtMktVZEh4WXpPUXNqeFlScXQ0dmpLV282eWNCdDdJWXNDWmZwbUpRdWVvdFpfcktmeGw3ZjU2emNHQml2anVIOG1BMXBnY1NFRjBNYkV1SmpGeWQ1czNCWl9JWXctVg?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 10:42:25 GMT",
-        "source": "The Economic Times"
-      },
-      {
-        "title": "Share Market News: Nifty 50 Outlook & Prediction",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVER3OWJfZTZVZkFWamZoRzFuMWRvX2lOanJBODdqZUhMLWtKX0pvWG5Yc3M2Tlh4UERoRVBfemJfenhsYlJmTXhQbEEtbzAwS2kyd2Qxa1IyMVJEN2FpM3VVWVFQRmxHR29uYm11WHZqUi1CWm55ek84NmhuY2Q0SzlRQ1BOWlo3b0FRdk96Mk9WcWNMT09YU25n?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 13:22:39 GMT",
-        "source": "Liquide Blog"
-      },
-      {
-        "title": "Bank Loans Up 20.3%, Deposits Up Just 16.8%: Is India’s Banking System Under Funding Pressure?",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zWkdQQVNxNzRlYjhEbTBtZGNpQ3BvSUVwQ3VvcmJZbUpNSmpqVU0tX3BETFlxWWxOcmVsQjZieW9uSUxRaWlocHFnZzdaT0FsM0ZweERUMUc3dzM2M0JjQTBhbkg2Z0hUbkdWckUxTDFWZmRB?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 10:54:49 GMT",
-        "source": "NiftyTrader"
-      },
-      {
-        "title": "INTEGRIS MEDTECH LTD. Stock/Share price , NSE/BSE Forecast News and Live Quotes",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV2REMXdtVmVJeWRRamhOUnozdkJQa1Z2eDI3dkdpRWk1djJoOGpXcnlzOWRyQ0FDN2pxdFpZMnNwXzFROGtwcVBwWngyamxEOFY2M09LVXo4U2s2U2FxMjdHRjNkSjE2SVYtM2psbnRMNkRhQzB6V0xMaWNWdTBQcTV3NGdGM1ZWN0hCVVdwelhmWV9xODk5MWJxdw?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 07:54:47 GMT",
-        "source": "Equitymaster"
-      },
-      {
-        "title": "Best 3 stocks to buy: Sumeet Bagadia recommends Asian Paints, Eicher Motors, Bajaj Finance shares | Target, stop-loss",
-        "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQeVUyRnRYS2hqTDFEMDJvWUNfTU56VDdsRXBmMG90N3NVZ2t2dlF5OFBHSFlvREtNei1ub2ZLWm8xZkZiMWx2bUhOM01XRUV4UHhJN1M4VmZzODh3Z1lnd1BZWGlLNUFPQWdsaFJ0Zl95T3QyWk5GdnFzVEJDVHNFV29yVXFVdldURmQtZmNDNzJ3cjFoWnhxaTl3dU93SlNReGZtM2k0emlPQVE1cUlUa2NtYlBXb1FLLTRGTFpRUEZSRGNXNVhXenFvTU4wbURyUVpxVDhKVjh6V0FrRnJwcGI1X2VrRFdwUFlnb1ZHV3V1Z2tQLXJkeV9SVm1RVkNJSktWdkJXLVhfaWV60gGSAkFVX3lxTFA3M2w1LWdtRzFLLTkxS1pTRm45REQyQ2xZbm5ZejU2THZMLXgyYkFENXhzOVlhSllhMWtCQjR6bW1oX2Rqcy03QUE1OFBuZXVidk1CNFBpb0NWb0llWXlCeHNVanQ4bEpWWnZfcmhLRGE2QXNoUS1YMDQzblFSOWRmczJIcU15R1M3Mm12YXFhRnMxeTN1dEIwRTlvU0ZJQ204QndCWS1OdnItOEZhS2I0WXRNUmlOUFVaLW05OXVNbDJ5RlJuMzVQdXoxdE1XOU83aGhmS25QZXRMNjNIZk1PdjB2M2QxcnF2OFFKdUlYZjNOYmdBRWd1SVFzY3h4S2J2UnJ4NnExYmpwUlRqWE5NSWc?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 03:49:48 GMT",
-        "source": "Livemint"
-      },
-      {
-        "title": "SPR Auto Technologies Share Price, Stock Price Today - NSE/BSE Live",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNTU4NWpsNUlSdHg2RXpLbVZ3ZTVyVU9CbHJHbG56Y09sYmFsZmhvbjYweUM0cllaWURuQXA2YnM4aDBGcklLZEdjQ1pJLVdER2d5TF8zYWZ4QUVYemstQmNIR0xiWk1wenZoS3BEVGY1bWRxcDh1TjJGWGRYVDRyTlNaWm0?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 09:50:02 GMT",
+        "title": "NDTV Profit Live TV: Watch Live Business News, Stock Market Live TV, Free Live News Streaming",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tNm5pUjkzYi15SHdrYW5vd3J1OGF1ZmVUdmtDd3J5am1FVk42UGY2R1B6WjcwcGpHMzBrVnh2b3BTSmRvMlViLThB?oc=5",
+        "pubDate": "Sun, 13 Dec 2026 07:59:50 GMT",
         "source": "NDTV Profit"
       },
       {
-        "title": "India shares higher at close of trade; Nifty 50 up 0.18%",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSGV5ZUxMRVFwZGhEQ2ZEcFdDMjhPcDQtRUhyZFVQMjdzcDUyamN0bjBHOU1ValRqelpvZlM0TmR4TnlETjJCQXVGRGlST1JLZjJ6M3NObEViVzhDVVBqVWFwaFp6Zlh4NVladk1NVkdrd1JMbmI1U1BTekY1ZkNiSEF2ZHVEWGRadnZ6TTVSaDhrM0tFOXdsV19iODdkOUQ1SXhsZXgyYlNZY2drWFE?oc=5",
-        "pubDate": "Fri, 11 Dec 2026 23:36:18 GMT",
-        "source": "Investing.com India"
+        "title": "Google Shows Wrong Stock Market Data? Why Investors Must Double-Check The Numbers",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzUzSXo1RTJ1MzJFWVI1cElWMFhCbEN3STZJbDlhVGxCU1B5bGlUTUs1dXJWTzhrRHJZWGlfczhZZzBVa2FsanYtWjFWalA4Z2s5RlhDVl9DMDU5clR3alVNWk9NUnFreG5EMmxkX0dvbFNlbGhVQWVlM0l5Q2x2UjIyOGJfOXFxaGRpRDR1QVBNMHNDZFJwVlp1RVlIRm9md3dGRk9WV3YyLThodzVQcUF5cVIwV3VkLUotbTlneUlDd9IBygFBVV95cUxNNUUwZnR4NUVKbjFYWWptc1FITENEanFiT3J4R2Rqb0tlVDUzVWt3ejJWb19nQTVqY2g3VXBUU0JsZENQc3UxNlpBOEpydTlkOS1BeDJsbzUtODJBNHpwZldGTTlfaEt0dHdoVDFFMjZVbDFXM1JWUy1xdDMyeWJWU2JiZGstYnBkRE9UTE85M1NaX09TYWQtYUthak8wc0RwazgzNWMwcWFXb3pJc0FuQm9FT04zMnJ0N3VvcTNEZzJTYlVVd0gxcWZn?oc=5",
+        "pubDate": "Sun, 13 Dec 2026 03:51:05 GMT",
+        "source": "NDTV"
+      },
+      {
+        "title": "Sensex Rebounds 1,200 Pts From Day's Low, Nifty Reclaims 25,900: What Drove The R",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5EdUlaR3hsWmM0NzRsdTdYd1VvWVYzakIwV01LRU9SU01mUXBQR3hLbkoxdU9jRE5IX3dzZENhT3A2SW02d0pN?oc=5",
+        "pubDate": "Sun, 13 Dec 2026 00:40:25 GMT",
+        "source": "Moneycontrol.com"
+      },
+      {
+        "title": "India's $814 billion stock market comeback faces fresh tests in 2027",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaVdxcGR2U05RTmJDbHRsMHRYcWhMNUU4T3lmQllEMDhESi1LX3lrOXNaVUtieWdkaFZzdG9HSTJiTFphMWJ6RG5rNElSRDBERnFIaWZId0hsNG9JX3l1THNfaF9DcWtqb3R4MmtnMm1OTzRoNlZ1TVlRS05LTU10UXJsNXh4bWdIVFFQcW1tamV6WENXcHJoWkQzcVI4OVh1TDVVYU9tN2NvdGNMaWlXbGc2UFhkZnJnVzUxNW1zNmFqamRyRVdRS1NtdlJTam_SAdQBQVVfeXFMTlYwamlGTzRaUk9rdmRiWmVSbFdqdHdxSDNwYjNOZWpWT0VkOFU5SXNyeVFEUFJJTnNFbWZ1VjVBVVpJbERONW96bUVaVWtTS2hHdnVUQkNKQTk5d1E5NU1DQlhIalVEUUZ6c0wxMzFBZUpKTFk5SzU1NjRiU0wtc0ZWaDRwbURHSTZOZnpjajBfc3dwNjJaeHJhdmJGNXhOTzR0MHR1YmtYbERncWNjblkzSUJBVlJMeHE4ZGZvT3VqZVloeW8ydzgwZExPLXh2Q1dLX1Y?oc=5",
+        "pubDate": "Sun, 13 Dec 2026 04:59:44 GMT",
+        "source": "Business Standard"
+      },
+      {
+        "title": "JM Financial Share Price Today, JM Financial Stock Price Live NSE/BSE Updates",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWkVfYl9zQjkwdkxBOTJObklVaDNGOE1XUHhoX0xIUFhabG44UUc1ZlJLZmpxNjctOWdqV2xmdWE0bWdzOXFvUXl3TGh6M1ZUT2lQTGN3aUh5Yk1fVS1HV3hsbEd1YkppOVNuT1VxZVNOTVI4emhRLUMydGRfOEJyUGJqWkFXWTA?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 21:14:46 GMT",
+        "source": "The Economic Times"
+      },
+      {
+        "title": "SIP in 2026: Equity, gold, silver and crypto compared – Which asset delivered the highest returns over one year?",
+        "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPSFVJSEN4a05wSGVKMEF0S3pDOWc5cGdaSXRaUWo5bzMwZ19zbWdxRG1abF9rOE1VcFhxVkNrUHEzajcxQWZMV1NGTk1kekpjSGRDZEdIWkpsNDk4TXVJamhzcmdRTVFZTXlMZGRWaVlvYVQzbS00M1JXS0JGakYyN3dCTENpSzQtM19ZU3AtYWpqeW1PTElvQ0NWdVcyX1hQOUdXTktMSXN3Z2UxX1FlZFNFbFVoZnRNdUtSTTE1VDdaS0x4NkpYV0ZOQ0RuSWkzTDM0ZG1JMHdSVnFPNVk4bnBMeElVYmRQY0JCV3ktbW9rZ3R6ZnpMLU1yMGprMmdIUjlnWdIBigJBVV95cUxQbms0elViYXN5OEhHNUZxZjgzRE9wcXFmZ19Jb1BIR1RtYVFnNDVvNUpHNnFVUzh2dndudG1PdGZ6bGRocW5wT0dhNWdpeWhPU0dicXNjdWFrSGxlaVQteHFvNkx6RzdCYWppUy1wMzdlQlRPdFZyT29keTE4SFdhZE9nSnBHMU9vVGYybHRtMGZ1dlA0VUMtaW1sbm5FNkhqUzZVbkVfU09oSTdiWEVOTGxYR0M0T1VsMnRYanRvRXFLR1g5dVd0ZGhHTUY1ZEFnM0VsUGJla0VKaDJoTDBBOTUzTXd5SVc4SkVaazkwNkpxcGYtY2JTY2hORmthdjh0VUhqLWFPUm5sUQ?oc=5",
+        "pubDate": "Sun, 13 Dec 2026 07:27:17 GMT",
+        "source": "Livemint"
+      },
+      {
+        "title": "NRIs, your India finances need a home visit too",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPT1QzYU1nYlUtMGFMV0xXQ3RpS3loVmN4b2tOZ2JWejd1WWxYdEw4N1pTdmRRaDhoM2FzQ2pzdzZ4Q01ZZTU3OHhrcG5FRHBEckdmTlQ2VDdhT3dlUFJFb3JsSWRNdzJ0bW1JdkYxU2hER0RrMWZLYlRDYlJGY0FLTl93RTI5YU9sX0VxX1daQkxnaDJrQ293N1B3SHktTElieVFJZzJfTTlpYXRtMGxXcUpCVWlTX2U4ZWNwQ0sxelpJQXRhN1V0c2Nn0gHQAUFVX3lxTFBkT3NCWDNJSnNxWG1KdnJUVmRScWlCY2F3ZGhJdS1NaG9mT293OXMzT3kzQXVVMDU5anl3UXN0MXpLZUY4RlBETlRFM1NUWS0zLXNLdXVjWTBRZVFKVGY3RHRZeGF6YUU1TUUxQVdYcHlnS1F6bnJrdHdsVlJVV3pCSmxvRkJwWHFQT294a1l1ZEhQQVVQeDVXQW0tbjNGeVR1QmRTTGl2MnNMNS13eHhtZldjMnhoaHNGZXJEcU82WUMwaTZqWGlvdGtZSW9hcVg?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 16:38:29 GMT",
+        "source": "BusinessLine"
       }
     ]
   }
