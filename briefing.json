@@ -1,87 +1,75 @@
 {
   "date": "December 22, 2026",
-  "timestamp": "01:50 PM IST",
+  "timestamp": "09:56 PM IST",
   "sections": {
     "world": [
       {
+        "title": "India formally hands over BRICS chairship to China for 2027",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ2lYRGZ0bk5MaTdYc3I3VmliNGcwWWpQaVRNT1BSckNSVW9jQjliOTl0dUdOc2hUSU9lOEltVDUzUmlNdG5LdEJhZXk5YmVEbDFQSXQ5b3lCdi16d0d2QjNya1c4bUE3MTA0RFdLb0dvdndaYkxLRnNVeFpBbWtIc0w3OEpBYktNOVFNNDZuWkxzRzdTRzFQc2VoWE5PVTlBNHhjY1VZUHY?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 12:34:45 GMT",
+        "source": "News On AIR"
+      },
+      {
+        "title": "India bans ‘overseas citizens’, foreigners from antigovernment protests",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSDlxNFpJV29ZM0FFeVN6RkZJb1d3LVlVM1hzWmk1NXhUWEdIOEFtQnlvWVA2dVByOVBHTjEwRDJXbnl5WXRJTHduNVdRQURZRlJCN2VRS1l4cmFzamhIWk9hMDVqaWgya2drUmcyY3pxaWF3ZTFPal92OW92bFVnYWljeWdtQTFHSWY5SlJ0cC1oQmU3cXZSSFVHQ3llZVBiVjI2cGdwcUFzbHp3RlJz0gG0AUFVX3lxTE5LZDZoMjBNdjlSLXBCRjFqYXFVX0lYY3lqb0t4aGxvVHBvTGcwV1gxTWN0LWlpRHRVaXBfSmlYcmY1MkpXZmpOckxVQWhuV2V5dlpnWmZhWEY2dmFySDhVUGRfLW9BTWpjSWI0cncxUlZ1V01NVHRPa01SYVZwQ3VjMF9MRkR1RnN6U0ZQc0FNTDVnQ21UU0xkNlRJYlpRTkJtYmJtYUVSTkpxUlQtVmJ5b2hjdA?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 12:15:56 GMT",
+        "source": "Al Jazeera"
+      },
+      {
         "title": "India news: New orders bar foreigners from joining protests",
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdzUwak9xcHNPcE9OZXJtcXdXdmFnb0Y4bDZocGdWQ21OeXVtbHhucEdNc2xjX2tzcFNFZzdNUHRjMzNxV3huNmdSc2hLTS1IUmpsZkpGckRmLVNVMV9qM2wtM0tvenYwTHlvU1hBOGNFbmRONlhUNU1Ba040SVhXbEpwX2NLODdpQ21yRVZsclRRbWNRR1J2eFdR?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 07:10:12 GMT",
+        "pubDate": "Tue, 22 Dec 2026 07:25:55 GMT",
         "source": "DW.com"
       },
       {
-        "title": "Magnitude 4.0 earthquake strikes Karnataka's Dakshina Kannada | India News",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMnQwRjFZbU5mWmVraEdrV0QxQUlsTnFEQ2lXWWthVFJkeHVSOVk2RW4yTkxWak1WQ2k0bVRJLUNvUG1jZ0V3WGVWcGtDU3hsRWJ0Z1BveDczSlYyc3QyX0k4bGJzd0N5Rzl3M1dpaVk5aUpkU3dLa3FSVnhfenNncEV2TXduXzJGZUhWSzBDZzNrYUVEaFlqNkdNUGtGTVRlSDg0blJyRlJlRDdxang1dXhkd1BpaExBY3lYUW5yTjXSAcYBQVVfeXFMT1VFc01rTGdXc3B4Z2d1MU02bEhwdVZpLU9HbHNyZGE5S1B3aldQSlpqdk5lVi0yOXdHeExSSmFsR1JtZHJBTnkxaFJIRXFMYWxYbkJxWHp0QTRrOGV1bGkyRG5vZjV5aVNjMEU2VWRHZGx2bkpTdHJJQmw5N19STi0wb0JGVzRxVzNpREc0cXlLc2dxbHdPZUl1SndGc2ZfcnNDZDJsXzE5LVZXZWFuTXZJQ0trOXhic3ZMdGdEWWRrN0hSRzFR?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 03:43:32 GMT",
-        "source": "Hindustan Times"
-      },
-      {
-        "title": "VERY VERY IMPORTANT NEWS RECEIVED FROM DIRECTOR PUBLIC RELATIONS SHIMLA FOCUSING CM THAKUR SUKHVINDER SINGH AND HIS ASSOCIATES",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeHFmdlRtQ2Q5aGVnQnJDOFA2dHFaSlFsRk80bFRqNm1GRkxHOE5nSE1zakxoeDJKbXRyTjJUQWVMd2cxcmhUZjN3ZW91SWZBWTJHaXpuNWxiVGk3RDVSM2tTTE43OWV0Q2RUYVRLb05Zb21RX1FQZVIyUFVEZ1UzNDhnM0tFYlZrQmJpbHdMZXBoYXRSelhQbDh5dTlyeVVQaEhEaHlMbkwwaXhZcVpSRHptOE5EbE5ma3lpa3ctQkFhX01McnhHaUJZNjFUQTY5V3h3Y0I4OC1LYm9WSWc?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 06:21:42 GMT",
-        "source": ":: India News Calling ::"
+        "title": "Air India Employee Kills Wife With Hammer In Delhi, Then Dials Police",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONEkteF95cW04d1hTMkg0RGg0Y2p0bXNOaUU2Z2k3a0R3ZGh0aGt1akhueGZDbTBBZkNXR01qNmc3eXZleDBLTTg5TEQzbmlyZ0tlS0VtYXQ5VDNvdnlnc1U3dDZUYVhwUGItdDdVLU9pX24td1R1RWtlOVZNUXd6aUxBWXZRbmliY2RxQVVaUTkxRWdkdzJud3lXb3p1dWo0d25oYk51SWg0MjR3TGfSAbYBQVVfeXFMTVFrQ1BEOF9ZNlBVYmtNZzlKTnZaQjBxa285Q0VJTWdpUHl3aHJvb0NlTjU0R0dhSzZMWm5oSlZwTVJzQWVTd1BDNTVhVWZFc2lTRXpCbDh0UFVHR2IwYWs4WktnS1F4UkY4T2s4SnRabk1FU3RjV0dJQU1vTTRBS2pBZ1BHTUpDNl9MZkhfaGxuUlhmcUluV1F5S3gxV1Rkb2gwenVObEl1QmFYcFk4QkxqcEpwUVE?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 13:12:36 GMT",
+        "source": "NDTV"
       },
       {
         "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WT2dXY3lZOG9OVHhpem9ZLXdoWG5ucTE4MWlsUmdYdmM1V0J4ZWVLWkZiX1RyWmI1NHZ0NS0wYmhORkNqeGtUeTVGMVNOS0x1bk9pTTU5X3ZQOWM?oc=5",
-        "pubDate": "Mon, 21 Dec 2026 23:06:49 GMT",
+        "pubDate": "Tue, 22 Dec 2026 12:25:25 GMT",
         "source": "BBC"
       },
       {
-        "title": "Archery: India tops medal tally at Asian Youth Championships 2026",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcDlFOEF6NHZwblJlMXlDdGpIaGJXeUZoN0gzd28wc2w1LWx6NzFfV0t4UERBOU9SY05ZdDlwZXRCUnNnT2NySHZHNzdQTmYwUGE2Q3ZTQjNSdFp5YWJkbVNPQks1TGkxVDJ2QzNhS0VCMGdxcUwtTjNZZXM0Y19LTDFpdW1Ga2NhdW44WGZiME8zX21h?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 04:35:09 GMT",
-        "source": "News On AIR"
+        "title": "NEWS RECEIVED FROM DPR UT CHANDIGARH",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVHRFdlI5X1VNYjcwV21jY250YVY1ck1GNnlBR1JRUktzNGRqeXRoTUMyU0ZxUnJ2RlhYeEo4WENhaDNJczdGMFZjQUk4VnJ3UktYZTVzV0VUb0pRd0F0ZlF5WHBIX0VXRExHaUV6Rl9vcUZWOTZ3Q2o0cmNuN190aHhqc1J1UDE2cldTWGlhMG9YTnRzWDRNUjhSTFo?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 14:22:38 GMT",
+        "source": ":: India News Calling ::"
       },
       {
-        "title": "National Mathematics Day 2026: Why India celebrates Ramanujan's legacy",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbUZIQXgybV9SMENIYWtvb3FicDR5WGt2RUk2MTdmRl9kREtMTVhYYWxrcjhIb0tRLWwzU1duOFNnQmdrTUpYS3Q2QjN4enhWSVVrZW53eDJDTEFvOWJiOHpqQ0dMTEd3VkdTWl9SY2wwOWstQjI1MmJIU081SHQ2Q3Z0V3ZySzQyR1A1NmtySWFyVjZOQkNJeFRhRWpra2xYY3ZwcFpOMHBFVkNPRjV1dXN5QXVJXzlLUjQ2Q0FjblFlaUg2cWFEQlZhRkVsNXNOYW43LdIB2gFBVV95cUxPeDR6YlpVYk9tUWwyY1RNTm1wNW9DZk9IQ1hSMV9NYlFNV3UyZlNIWDQtY0w5SjluOEJISDBUUWdxa2tldC1LdUI2Y1VuZkNLbll5d0RKR3h4NFVEd3ZMbk10LTMxamNrMkg0X0ltY3A0U3poMXlfdF9SaUJ4TzQ0T2xrNVpvTjBNNEx4dnBjMFdYeHVaM180Rmw0RzRnNUZiUnpxSGNkanVCSzh2R3BWVTRmWUFKVVRYNjVZaW5fblVlOEtuY3FNeTd2NGxfNFh3T1FfMUxDQXpPZw?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 07:06:00 GMT",
-        "source": "Business Standard"
-      },
-      {
-        "title": "Team events lift India past Chinese Taipei at 2026 Asian Youth Archery Championships",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbW5XbXE3LTJZb0lnQnRFVm9TX01xNGx2Tl9QbHF5UkhyaVNOMGFqVTRsZ2dBTzF4WFlsNWltZUtlUXJOWFRhNlVybDhOV2JiWXNSOWlONzlZeUJaTU90RWs1N0lJUmpoU2dmX2tWblZmem5mQUJVOUNiaTdfdExuSXdiOTZfc2tlV3Q3akpBMjVISGRQc3pDX2lIRmNHQ0YxdG9wOFhWdU5NV2hXclJLU1JmUENKdno0NU1xWU9IOVFTUQ?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 03:43:07 GMT",
-        "source": "World Archery"
-      },
-      {
-        "title": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDc4QjNhNTAtN05VOWtVbGpBajYxVWlZR3NadFk0US1HcmlOeWwyQU94aU9aSzNaY1Z4N0xLNi0zbURWcXhiQUZQamxfNkZnbTZhaXNjWEVMY0d5ajVRWFRpejdjb3BqR0RueDQzTTl0LUpyY2VTNTh4SHVQY0tZRmEtc25GQWpUY1ZSMTZOdmpTVDZXNFV1bG9iVHphVlR0dlpEZFJMSUJ4QWszbGE0U0F0TkJTbGxH0gG-AUFVX3lxTE5jTjRMRTJPUVFMWUdYQl8wVWdsVlhsR2NTYm40X1c3VlRjV0xQeDBRSEF6eHNCLXJPWlc3Zk1NY0Zkem4tOVZlMmdfam5lUkxlYjdGOFhrV2FUNFk3aDJlcHFVdlJBb0l1cWRuTDFBUy1RQU4wWHhhRG9XejM4aE1MUmF2Ql8yVHpmc3c0Y3R2N2pFbzVfa2QxNk5hUUR6dzFQMlhGRlJYVkJWSEVHSmRFaFdEZmd4Zi1NOHBxeGc?oc=5",
-        "pubDate": "Mon, 21 Dec 2026 13:48:06 GMT",
+        "title": "India’s coal mine disaster: Families clash with government over delays",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ092MWxOeExlaE1nOFFXTGtoalgzVjBlclJjNERMSnJaczF6OGJ5dEFsMnBabmdCX29FOWFSdF9DS3FmUEhqVEk1S3d3cGpjNTM4Y0RUdjBuR3hIQWJaTkZ1d1c5SkRINUFUTVJuTEtlbEhvZFJoSy1jOHFqZzFxdzVUVTNaZ1Bud3BRN1d5XzRCNTRmMXhHUUxWQWlucl92NjNtVWhRWHJNOVNqN0syOG9BSdIBuAFBVV95cUxNZlFWRm5iZ0dUajNwWm9VTzJBNThnZFhfRnBKYjRyTlU0RWtpTU5ULXpEZUZCanN6UTlGOFZ2SG81ZDkzMlQxc3c3RVh4QnM5ckRENWxpTVdFd29aYWhpdHJvdjM3YWRhY3FDV3RYcWhENzRtM3NWOEoxSng0TC1ESE5jeTEwMFk1QW1YTm9OSUVpQmphQlpjNUw5SE5OS3hnczNvc0ttYU5sMFFDcWx4OTl1V3phM0w3?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 16:04:55 GMT",
         "source": "Al Jazeera"
+      },
+      {
+        "title": "India launches first International Commercial flight powered with indigenous Sustainable Aviation Fuel",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeUJ5SllRRUJ0Z3hneVFFZGNxZ1c1My0tei13TV9oamFCbHJnN1dPN2lDaldCa0RCU3N4S2pNc0hzNFlpcWhtZTJBQmdDMzlPNHUtUWZyVE1JMTVpODdMR29tR3pnQ1JCOW12N1d5M3U3Q1V5eFZDaUVtdTVQZ3NNOWlkd210MTI1VjJHdEhaSjRSYVQ4SzRFV0FrNFR5WnMyemxldDgwdUJfOUFoamxOaVFkRk1ubmk2NXZWTjRZdFM2MFg4aTFJ?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 10:17:48 GMT",
+        "source": "News On AIR"
       }
     ],
     "ai": [
       {
-        "title": "AI Is Not Intelligent",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByMkllaFptUkNPZVR6alE0ZDV1Vnk1aGtQUUhyNURidXFHWU83MXRuLTJOekRBWG0xYXVyaUtSSkJnZXJ0UUdWYjViUG5VYTFkVUFPb29nT1V4QQ?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 04:11:10 GMT",
-        "source": "First Things"
-      },
-      {
-        "title": "Best Open Source AI Models in 2026, Ranked and Compared",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 05:26:38 GMT",
+        "title": "Claude vs Gemini vs ChatGPT: Which One Should You Actually Use?",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6Xzl2a2JLbkVPWFBreTY3MjZsenNIWV9qTGxncUY5dmJNZ2pVNGZCNzB4TUpnY0VUVkV4MTNQUnlNT21lWWItTVN6bEpuMUY5dEVUdWdKQXIwdE91?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 14:12:18 GMT",
         "source": "Fello AI"
       },
       {
-        "title": "AI deception: The computer that is talking to you, is not talking to you - ABC Religion & Ethics",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ0FidGRMRHI0VGk3Zl9QdHpnYTNreDR3ek5fcDB0M1BBTGRmSWlfS2VyNjZkYnZzVi1tMEhBNm1UN19ZWUFsNXRndlNJdm5SbDliNTIyVWM0eHZmZjRMeUVXbGxIMHltdTVQTjZKMkNzNVZvT2cySl9GMWJ2cUdTd3BNUWJKLXJtSElkenJIQnVvQldib2JfUHNKWmRucGM0VUE?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 07:46:11 GMT",
-        "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        "title": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX0RsU2kxUHVvaFlzbmRDdG14Z0FmMjZYM1hodUhTRllWRF9oT252ZFo1amJULVhJSVppSTRIZHNMdzdJdGxjOElNTDVNemFDSG1YREFtQmw3THowMW11R1UyYlZzenBxUW9ubmVRQVM1QUYwU2pvaGVZYjZLb2RqMl9kQlhPVjBiWi0tNzEwLUxxczBpaV9LTk14WFBVUVF4VXhiRkt3?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 08:30:00 GMT",
+        "source": "The Guardian"
       },
       {
-        "title": "Medical student LLM use: The benefits, risks and opportunities",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVFNQZEl2MTBuQ1czVUdpa2MtYjMza0JObTFLSGVGZ242eU9CS0dqWHozLXdibmh0amJnOFZBX0NwbmdfQktyb05yT2hNSmhCOTRVeGJUeklWalFPVW45XzRkN19VRDBfQ3RjeG5VR2Z4RXZDLUtWVTBaMDZkQnFNR3VjZ29IMTFaUFQ3ZnZqYUNqVC1vSkkwdmgzQ19yMjZUb2FGTmUwWVRfTVdfQWhiU3RWUjBVTm5OXzM3ZUx3?oc=5",
-        "pubDate": "Mon, 21 Dec 2026 14:49:42 GMT",
-        "source": "American Medical Association | AMA"
-      },
-      {
-        "title": "Experimental LLM cuts energy use 96% using neuromorphic chips and ditching matrix multiplication",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWG5uRlNXUmdKZlhPS2RFXzRBNnNhOV9KS2N2Yll1ZVhRanZxMXZfODFXbElycmJ3TVZCeFNUZ1dfYnBuSll1aUtsUXc0Q3JyQTJmYzZTQ3BTTER0SDE4T2JvMGhYRXZSR3kyaEpzTVFoY2ZTS19TaF93WVhTX25aU3gxdEZXenNTbzZYOTdEczhvUlk4VXpHY3pTV1Flc3NWTzFIMVY2NGc5dS15QTJBTi1rbVJ4QWQxdzMxSGdjeWFwLUJRakJB?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 01:17:33 GMT",
-        "source": "www.thestack.technology"
+        "title": "Choosing an API for Tracking Brand Visibility in AI Answers",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeHJ0ZHBNcmMtYW1JLUtWZWhlWDJtR0tUN29hYzRacXl1SEg3d0xkRjhTcGdQUGpPeDVTNFpDdEFmVW9vX0RGckgyYm9vTktNT3F6cXd4dk9fUmN6OHpqd3dJd0FPZlNfdXFwX1RYbURYTXRMZ3lGM1RzRGMzUEJRb2FzemQ1bHc0a2c?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 13:49:04 GMT",
+        "source": "HackerNoon"
       },
       {
         "title": "Gemini vs Claude vs ChatGPT: Which AI Tool to Learn First in 2027",
@@ -90,39 +78,63 @@
         "source": "TechBullion"
       },
       {
+        "title": "Anthropic's ban on Claude aiding LLM pre-training sparks backlash",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRUlNTG4zeGNBV3NQSmkyVlNqQmVmZTF5T204S2dMaWJYSENyZVh5d2d5TW9Lb0FCaDRaM2NIdHFUaWpEWWZNVmtKbVZENVgxaDJYaWZzWS1DcDJCa0ZnZ1pDQ2NidTB3YkR3VjBzZEZlc29qcU5sSXgtaGh0eWRxLTRVYzFDbEdCVkU2Z3VCdzBKa01qYVIw0gGcAUFVX3lxTE03Q1pVbnhZTEZ2dFpkMlRJTFI0aTd0VWUzc3NuVVlSb1VrNnFYdGJXRWlaMkZPaUNTV3owQXcwelA0THlkbjdtWFljVEYxcTY3RFNwcjBxMTF2Yi1jaDdzYURJazZoMEpMMFc2ODdWUnNKQ2xFQ0JrNXNmbHg4S3dBME5vdjBWVzNPQTBBQks5SXE3V2dUTDN4VUlnbg?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 04:05:00 GMT",
+        "source": "El.kz"
+      },
+      {
+        "title": "Best Open Source AI Models in 2026, Ranked and Compared",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 05:26:38 GMT",
+        "source": "Fello AI"
+      },
+      {
         "title": "GLM-5.4 vs Claude, GPT, Gemini, Grok & DeepSeek (2026)",
         "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiYXd1aUcxZzNvWkN5cTVRa1pUOVQ5SFUyRDdVQkNWSy01SWNFeHkwT1Z2Sl9iSnROZFRLMTE0aTBkWlg0MWxkTnFNbEk?oc=5",
         "pubDate": "Tue, 22 Dec 2026 02:55:57 GMT",
         "source": "Fello AI"
       },
       {
-        "title": "Anthropic's ban on Claude aiding LLM pre-training sparks backlash",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdFZxZ2lxSEhDcWlqNFpHbTRjbHpQUFAtaGNwaXJEdWZIbjhVeDEycXAxMzUtcTFGY3h0VU4zMkZrY1dYRV9McVhJVzRrbE1wbm9VTEZzemtER1hHOENSdEVac0d1WENjVi1wTDJCcU9kb3JfZzRuYk1VcWpranBzaUJZX3l2cTFTeWNSZWhER2lTUDJ2TzlUU0FEX0JBTFdycHFZ?oc=5",
-        "pubDate": "Mon, 21 Dec 2026 11:00:05 GMT",
-        "source": "Anadolu Ajansı"
+        "title": "Google Gemini Adds ChatGPT and Claude Memory and Chat Import Feature",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOM041V0Z0SndvUDhwNURRelNKMG9GNVBWamM2b0NWZldpbmVzYkd0U0xIZ1l2SjU1Q3Itd3hEaldlQTZKdWRWN1NIcXU3TzRqTTdxOWhrZnRNUVhzRHpUN1VyNEZWb1RrMm05OXVXT2o1cWs0U2t1ZjZxak8tTk1YcHZ5VkdEX1RreWc2Ty1jMVpMc3NycXNRY1lrUTFYVmg0Z05vWTVLMThGc1B1THBnOGRVRWxwVTJIRFhtQTM2TlFfYlZ5?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 09:46:50 GMT",
+        "source": "IT Voice Media"
       }
     ],
     "markets": [
       {
-        "title": "Why did the stock market crash today? 5 triggers behind Sensex, Nifty’s slump",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVmFXZGxiQllhajdDX0hDbGxhd1pDLWQwUDUwbUpVRV9HSFdvbXNqR1FvWDRTeUphb082blZtWEx0ZmxhRnY0SFlHUWI0U0J0dmtiMUVhYXV3emd3VWVjaEJmSWQzQXB2eG1IeldVMWt0Yk50OVBVZVp0SU91QUVfRmt2eWFCVnNuSEkyZGVOWUg1dElmUGpBTHNpTEhkeEU3TktnNGc4SXdsSkZtb25MN3lWZEhmMnBBaERJVktHUVlHbzIzc3E5ZUtqSWZkeVZPTkNfeEtfVUHSAd4BQVVfeXFMT2hZelVaSk5iUTBYUzB2SW45TVhpQk9rcU5UYy1Eclp5M0lkRV9rdmhiUW5IYVI2aGlQeHNwVXpzNXFabTRRZS1Va0lOUlBPM29WSGxJNEQzVFBxNHU4WW44bmVDR3hfZmxXcUFkTkhZYm5aZ2xLNmQ0RnFFNkJrR0ZqUXE5NTl6a25xaUJid2E3SHVzUXIzb2kyMlpnV0FPeXcwNGY2bkxyVzhRN1VyQVNNUDkxV2FvM1hldi1Nb2NhVUx6bUU4WXBYR203UTJ0M3Uyanl4TDl2REZnRmln?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 07:39:05 GMT",
-        "source": "CNBC TV18"
+        "title": "Stock markets extend losing streak; Nifty closes below 25,500 mark",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVG9SZ0RnakVUT19aY2FLZUtIYi1NU2tXdXN2c3ZKZVRaSU9DR0dlWmV0a0JEakhPS294TXNDX2RXcG0zUXNJckdvUzhyUTVNdUpwX29xX1ZwdVFqZlloczk3VkZudFRnUEVBNUJtRTNfTTlyMnlsUnZkRnFvMUpxSm5QNUY1SGVxNXdvZlNsSDZqdkZHTHpUdVRIYUFvcnBfQndrekg1OFdmVmwxNGxYQVMxREhpTF9KaXfSAb8BQVVfeXFMTTJBSC1WQkJZdDlrRWl5ZDlzWW03ZEJ3T1Z0ZWRzR3pOQU9kWnlhSXZJMjRUSm8tcERvSXNzbzY0cTZCaW8xdTUtZHRLazZFWnRlV1VVZmdXNjdhMFFiX1dQNFUzYmdWN0w3MDh4NXBRUloyaFU3Wm9hWW50eEhMa3BsUmF6WHBuTUFkTnR5SU9pMjQ1NGd1WWFEaXdXQTJWX2pONHlPNE9HdVMwMy0zSkh4dVcwVDR5ZXpGMlhPNEU?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 15:33:00 GMT",
+        "source": "The Statesman"
       },
       {
-        "title": "Why Markets Are Falling? Sensex Down 900 Points, Nifty Below 25,300; Three Reasons",
+        "title": "Why Markets Are Falling? Sensex Down 1,000 Points, Nifty Below 25,300; Three Reasons",
         "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQeHJzdWhxTVNBY2lKOThaU0RTQTlwdHloTVRPeDJtM0ZhYzdOcFR2Rm5BRFcxQUNlcndXN3hhd0JnYjB3TkRDVDZRUzliVE5WalJFNVJFRVhWLXBWWUJWQ014Y0dpZE5lWS1OSWZNRFNUZTNZSzM3Ukp2UG92MTZteF95a1JQNWQ1b2V0dE03NG5WUjUzOUZUV2NkLTRXbXotMWxKb1gtSVFmb01tVWpzRXFyU2t1UTVYZlhabDVNNDJyVkgzU2RKOTlVc0haT3c3VEpFakV0blpyUVFmQXVBRHJVZ3NrWWk5LTB0OHI0UEJUUGNhYXhsUnZCS19KWnhNdG5Jc0dteUZPWngyN0gtY0x0TElyRjd1dkVvb0twWdIBpwJBVV95cUxPTnp6cUdDa1dsTjJpY1RwMENJR21PVGZrckZoTkZyTjVCV3VXNWNHZUx5TUlLUjQ5bUxmb3NPUDFnSmx2WnY0QzZlUmF1T3M1cUJwZHMybnBQQThxU3FSVG84YU52UUYxSmd3WFpQc2VEOXp0XzFlOGxZYmR1MmVpUk9EWk9WYk1FTmpidUM3dFZQdUtyQXloUGRrNlBTM3otc1hXZjlaYkhhcUx3RDJrZ2NyNnpERGk3bkxuOFhSSDlFT2FKUXhrT2xtVURwd3JxbWF1b1EyMWpaRERHYmlpMmlKVlpkV2dCRHEyZV9LcHpveldDU1FzN0VUbldjeUJpYm5fZ2Y1YVY2dUZsVlhpQ2xYV29iQU5uUmljcW1pakZXeHFoa3lV?oc=5",
         "pubDate": "Tue, 22 Dec 2026 07:10:45 GMT",
         "source": "NDTV Profit"
       },
       {
-        "title": "5 reasons why the market is falling today: Sensex plunges 850 points",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPemg4Z2hYQzVCU0NtcmlFckFkQlZDRG5ud1RVbFdHYjl0VDNuS1dfcEJMMFVhTnluTnc0ZkNnZWl0RUVCUmIxLUttRk41bFd5LU9kUG5XSUQwWDFDcWhnMTJiV2VaamlkaFA4cW5IdFNobW5fNm9RUjN0OG9DN3ZvWUFuazc4cXdrdDJfRUE1XzZ3anZpczJfRXlzaG80a05MWEozYTl6U3dwbjJiVThyMDhQWXlvYVXSAb4BQVVfeXFMTU8zZURXSTVlcEw0X19vWWRlQUhVeDdGODVWc3JiWkJvR3VWbnM1Y0xxSlp3Sk5jNE1iMDg3TVhCNFo4bDNIeUVnanlXSVNzMnhBeG5JYVpGcTk1eGpJZ1ZTWEVVYllaOVNVV1dGRGFibGl3dTRDUzUtM2dybVlGbktoaEI2bzJqX2piRExaei15WnFIcjZ3Sm1zZ0pid2JESlQ3MXBpcjgyUW1MWW1qYTh0T1lhR3BTZUtiMVY2UQ?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 06:56:05 GMT",
-        "source": "The Financial Express"
+        "title": "Stock Market Today: Sensex falls 446 points, Nifty slips below 25,500 as crude oil prices stay above $90",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObFU4YXd5ZWhVeVR0OGIxaEpaYXBiSjBQZVJwNTIzcHEyNzgwQWMxSllyZVRGZkhTVTRuYW1zNXpqcEwxakZJQ2VnRmdvSWRydmIyeHctTEp4ckh5SnFOZS12ZkU0VzIyQWJxdDJBc1lZa2JZZmVJd0d6RHF4RXBBWXQ3bXhYSHE0UDJIZ25sMURvQdIBmAFBVV95cUxOODBQQmp1SzFhQUdCTVNxRnNCV3k2U2hXcERyTDVuVGVEWng3d2xnMHFXV1pOTXBoS0lfdXFsSWlxM09uSVRtZENZTlNDNEJpc0JrMWJ2TjEycEtMSnI3NEVYRHA5OUFIMEIzOUl0WEVtbGMzdkhTdEJlbC12RUFKOGRrT3pzRDhhVC0wYmMxU2hVbERBTUllTA?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 13:22:02 GMT",
+        "source": "The Indian Express"
       },
       {
-        "title": "Sensex tumbles 600 points: Why stock market is down today?",
+        "title": "Sensex Today Ends 446 Points Lower | Nifty Below 25,500 | Bajaj Finance & Bharti Airtel Top Losers",
+        "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPZ29vWWdLSWRWbThPa1lQdDIwdlEzNm9Wd19PdFJySFU4aEJpZ1VKdm85bS1qaTZLRHk5N09ZbHdDbW1EZUZRa3FaUnBvU1ZuX2Qzbi1ORnlZMnFqMVRELW5SUlE0Z3hwYlBBZXRLRHk0RVJUM2FVdDlpNHJ0aElUQy1pZ2Q1TEkzb3o1UTNwWFRQOXVBeWhKeHB2ZkJ0VlBBQTJfZV9KaFVVemhmVm5YSXZYZ3pFNXhtNFphUmI3LUQ2bW5QRm9rbzhmZFlhaks1eXRWWHpXT21EOGhhWXFKZDJDTnphSGtrVmpIRmJjUENSWDVMMi1lSTFGWlRhNVFPQ21BZzUxakp3MVFJWmNTbnEwMTFlSGZaX2tWY2FmTlVfeG1ueHhJNC1CRklqMWdGeVpwem01b3BmODcwV2NQYkliWGtMTUpOVFR2NGh2Q2pHTnU1NkU4ejBnX0V4a0pXMjJmd3o3TEc?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 10:54:17 GMT",
+        "source": "Equitymaster"
+      },
+      {
+        "title": "Indian Stock Market Today: Sensex Falls 550 Points",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDhqV1AwODhsbTBUTmlxaWtXemJVSGZwZl9iNlB1bjhxblZiVk9PWGh5MUFHcDBiTnR0bmttM2xMZUlrWllSOTdKMEhRaVFLM0d4cmFJSEFPRjJZT3hISGExSG85bDE0a19YQmF4Y3VQQW9ZOWR5QXNJajlJR1owV1FFbnpJdw?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 05:09:00 GMT",
+        "source": "Equitypandit"
+      },
+      {
+        "title": "Sensex tumbles 1,000 points: Why is stock market down today?",
         "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRnBQZ3dOXzk4RjFiU2EwUEFfblRfcFlabEZObnRVWlktelplX3Ffd3I5YzZyalc1bkdLbk45VHBOeDlJX2owZmc1bktLb05rM1ZHOEd6djFucS1GcFdqM2x0U1pYMFVlZGZRYXFzSDhuQXBObU9Hd3BRM1J2ZWpOZ1Q4YV9ZQ3h0cXdoQlUxaV83Zkx2TU1QUW04a3g4M2RWWWpFQ1NpcW1Odm5MRW1waThqaEN4bVBlZ2JtUmxDOEhPNXAyU1FtQloydV9rZ0V2emFfc0gyeVROVzlEdjVpbnEzYWJYYWpSSGdPRlNFSdIB9AFBVV95cUxOU3VQV19ISFRSRmJjWnAycUdnVDN4bTJMUk96cGNhaDVKQVVSTlRobU8tZkllWFgtWFlvSUswa0R2LTlDbnZvWWcyTE15Wm9rU3JXRWtiTWdfMGZLcUx5Y0VTSkFCZFhUYTN6RjNxdXZ3WjM4TmNHX1F5a29oS3Iwb0hodFl6R2g3TW5HTmpJVWNXdUc3WGpYLWhvQi1kU3V4NVp1R2tYVF9IZVc0ZndhSldxb29LckczcHB6OGJ1eHJsUWhpUDEyWDZLWllqS0hoNHE0RTdOVUJBY09OcWZldDFMS3FTa1MxbzVjd2lOV2VDMFRN?oc=5",
         "pubDate": "Tue, 22 Dec 2026 06:16:59 GMT",
         "source": "India Today"
@@ -134,22 +146,10 @@
         "source": "The Economic Times"
       },
       {
-        "title": "Why Market Is Down Today ? Sensex Falls Over 870 Points",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ1FBbTFPSkFOZXNSbi1rdzRyOS1UeFBGTzZCTlp4Wkxia0pOdHNVTy15bHlNTmthRXZzNEtqLTl2dXVuQ0VrRVNUZ2d0elNKQ0gwcml5ZVNucmZIMVhoTkJOUnZvbDhyc3RZazJmM2w2cEpvM2pvRlZLMXA0TERTUmtrejhRdnRfWjMzYnBid094Ym1OWHByUHU3cmhxc3FGOHlPbg?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 07:36:18 GMT",
-        "source": "Dalal Street Investment Journal"
-      },
-      {
         "title": "Jio Financial, TaMo PV, Suzlon, 40 other BSE 500 stocks hit 52-week lows",
         "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQUNDODY1aGFsb213VTNiZkFXREZoQ0ZzRllNZXh3NTR5MnJVbkRLMmdzV29HZzVBNktGbmxvT0dGYmM3OHBVQUo3SjB4dDVGb0U2VFRjZE03TDg3Zm5CVDMwdl94Qm1RUmNQc041VU5LX3FwRXY5Z214czJDcEtEdmxQOHFrUC01Yjl3STNmTmJTRkdOdHZHUzF2Qi1tVmI0UGRzMUx3SGdXM3lKdmEtUWZWS2EwamJlWXpYQ1FuX0p4TnlmcHVLc1VfTmltc2FhTVHSAdcBQVVfeXFMTm9idW82eWxYd2poQ2RtNGVwUDBBWHRnMlhNMzNrWjBFc2gxQmFLcXRZQWRCc1RpTGNZRWxabWtzNjJYQl9xVUE2UllSa2ZXLXo0eDNOT1FrNjlZR2xmQ0szU1JhQmViQnFLRFE3YllDaGZYRTNoQnBaU3hucGRYeDM5YUZqVkk2b2pqc29lN3JYT2tTOUc0SnM5WVA4ZzZrZjRqenBkeXUwMGRDMVc2T3pKd1lrcUZveC1XVXRELV9Ld0hKRjM5dmpvbWdhTkQ3bnZBZVMxLU0?oc=5",
         "pubDate": "Tue, 22 Dec 2026 07:43:02 GMT",
         "source": "Business Standard"
-      },
-      {
-        "title": "Sensex tumbles 1,000 points: What's behind today's crash?",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS0dnTlRqQnkzWUNRbXJHRVViUEFlMHViVlhPVVBwODhadERZRklsa3oxRmF6amg4eHRvLXlTMlljSUF3Z0VhU0xVeWRHRlBjU3V2UjZtRURnM2Q4NUJpV3ZVSkNPS09TcGx2ZC1wZEU0X1JxcGhvM3VKbG84Yl9faUdpN2NiT2hQckkwNVFEdWdnLVM3UGx4RkZLaHlJT2Q2N0ZqeXRaOA?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 08:04:21 GMT",
-        "source": "NewsBytes"
       }
     ]
   }
