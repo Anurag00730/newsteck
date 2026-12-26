@@ -1,9 +1,156 @@
 {
   "date": "December 26, 2026",
-  "timestamp": "01:50 PM IST",
+  "timestamp": "08:58 PM IST",
   "sections": {
-    "world": [],
-    "ai": [],
-    "markets": []
+    "world": [
+      {
+        "title": "Canadian government updates travel advisory for India",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORk5mZjNWM05kMFA2SkFheFJqaE9zbEwyR3NUVFN3X3JwUmY2WEVzVzg2ZkNEMHJzQkoxRGlHVUs5QU9MeE90eEJoMExaV1lZSXVmbFJGZ2drR2FDZGNRLW5KRlBxeUpFaWRPdmp0eFVJVTRNb2hzM2xVMWozbDhmZWtSMTZuQQ?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 13:49:40 GMT",
+        "source": "News On AIR"
+      },
+      {
+        "title": "India News: 8 killed, several feared trapped after explosion at illegal Meghalaya coal mine",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ0dlS3NSNmRodU9kalVKa3pLQkc0YWg2U2VIcE5lT0s4MERQZTlYQ2I4OUZoNWQwT01xN1VPZmI5am92X0RKT3BzMzJDc1hYOXVaU21kcDVwWi15NjV0R290SXpISUlyVk1rdjhwam1xMVJYcC1LYm5IdHR5ZzItTU9wMFlPLU1uMFZ1MFF1ajdxc2hwWFBCQzdzREh2TElf?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 08:25:57 GMT",
+        "source": "DW.com"
+      },
+      {
+        "title": "Trump's overseas jobs probe: Why India should not raise GCC concerns with US, explains GTRI",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZXlQNjRwX25hcnM2OUNvU0I4dXRrUjRBaXQ1RmlheThBLWY2LWtqZHlmc25Hb3FXNHozbnNhV0lDbC05YmIzUjkwSklhNk9URS1vd2o1Vm8xWm9wWHc2S0JSSFRoT2IxNVphc3BvcmJJREFJb0tRU2M0SnN3ajdRZjVLRU90MGhFV3U1X1RTTFVlYmpCU2FkUXBzT050Z2FybEpZWEU2cFRvQ0I0TWw1M09UbWRrYTRIY0ZpTzdOQWRhSHNJZGwwR0pBcm9YclNjRFhSRTNyUlpTV19H0gHiAUFVX3lxTE1PRnluQXVvaGlNRTZDTGhGZVpwcldhYWpIM0pZZ2kwcFVHOWYtd2RqUFNtakh5ZEhCZ0hBTXRwb0ZwV29KYWVoYlRoeUVndFVydWF3OURyZGVwNVM1VkN1bEZGdlBzYUtQQnQwNlBPRmdaelZPcHZYeVlOM2kxSUFlajVTaWRYVWRBbFhnb2JDZFMwazdRU1d6TENPREh6VFpjMmtqTnkzcnhnZjc1QTRDT2pGYm9TRVRJandPdjNoRWxsLTBTSW0ybWViOENMTmI5NTBXbmRWUGFqRFhpOTVodUE?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 12:18:41 GMT",
+        "source": "Livemint"
+      },
+      {
+        "title": "India's digital governance evolved from state-level initiatives: Study",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWUN6c1ZNSWRMSnZqY18wdW9tb2NRVnNTdVM3SHUyT215MVJLRzhSaDY5bXk5cjBuTUR3RTJOTE1WQndvbFJIdW9qampuVFg1VDhtQUQycDNQUERnTHA4UGlSM05qMVRzOWdMcTRvU05VcTVtY0hBXzBlNm51ZWdSTzExNktpV3NuVjFIN1FYSFU1YVFfWV94eUZuNlBBRUdtOUFNR3dYQ0p4ZW9sN2hpdTFvM0tnSjdU0gG-AUFVX3lxTFBqbUZkdTE1ckRlWDVLWTZNVlBjVnNYczF0RW4zR3NONloyX2pPWUJ3MmxHemFNZTlyZ0VjRHJTUDU5dFFBYk5XaDlndlIzeEF4RFBHUEg3RHVZMzhqTlVScGtvdzlnMmtCUll2Wm1MTWZlU19KdUV5c2pKekFtcFROMW5GX1RwMG14RVFHMUhpUld0TllSNW8zQVZIUFRQbVBiQXN6MlRwbkt3blZac2NaN3FVRkM0RVRoUWJaQnc?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 14:32:07 GMT",
+        "source": "Business Standard"
+      },
+      {
+        "title": "\"Reservation Free India By 2047\": UP BJP Leader Doubles Down Amid Row",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcjhQY090RWp5MElsMGt0NmxtRGhxVXlDZWF2NEI0cGlqblF5RVNyV3BGVG5tUG1BbVRQblUwbEI4M2pGVXNLTjhzV1VLWEZBSEFjMGpLYmpQQU5WbUFhZGF2b04wd3ozNDgtODV6R0JCcDFwR0ZORGdWalVmQnI1VUZDWWNmRi1qd1VqekRhaFVIRUxGRk8wNzF5T1NWMTA1MXN6bmRqWDdFRURiYUlMeVNuU1hodk5nQU5qTHJNWWFjd9IBygFBVV95cUxNSW1RZXJQQlo5Y25mTXp4ZDVYaWJHRUlDcGR5SHFfMko4YmFtQVJJUV91MGdWZVZOdERRWWhGVW02X1d5cEFoT2RtbXhrS0htX01TUG5wYVF4cmhfbmRSdGptWWNxMnVsS1lKblNiZEIxSlN6Z05PRkQ5eWRFejF5SnYtY2RtSlJ3RFFZS2FYMXpwYncyQ3FSZE9IaWlaUGVWanlGcFFFTE9IUm5zWkZQSFl6a1RNZ014dHA1aFRXekthQXFLanlfVXNB?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 05:36:53 GMT",
+        "source": "NDTV"
+      },
+      {
+        "title": "2026: Protests, viral one-liners and cricket - what got India talking this year",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40OTZ3TndleVZTMm12RGJodFNCNnYydmNVX29xVTZMNHR0WTZxcGZ1bndRNElfcHlFa0h2bjdjakI5OWIyaDQyRU1YTld2elkyeFNVVUlkWUtRblk?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 02:46:24 GMT",
+        "source": "BBC"
+      },
+      {
+        "title": "We team of jay j singh heartily thank each one of you for your valuable support and trust.",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcUpFQkFRREp1RmVpbWxMbTQ0bzg5WXNLN0hpMVZQeGFPc0oySkRORDNzTjMzSUZiTEdFNU9nSXRZcEY5aWF6SWFQb1JkRWlJSWxfUVY0MG1nZ0pndFFGdkpXVVN2YjJsT3M4SDNETmxMVnpmd0NPWHFEQ29kSndBdjhZSmREN21pQUxtaV9zQ3V1b2RpLUs5VXZTa0k4ZDNVazBHR3cxeG1ZUXNvd2h1Vm5GOXFNUUJLQTJtTUNaTVVTT3RKZGxjSmhwdzlhTUtOZEdYVXZrWQ?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 14:32:38 GMT",
+        "source": ":: India News Calling ::"
+      },
+      {
+        "title": "Prime Minister Narendra Modi highlights India’s Digital Governance Journey",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRTk0VWp1WXgzU2kxVFlVaFhHYmVYd3VkcUR4M2VZQklMZnowRGxFWGpleDl5dWxVU1daTVdYdnhOUWoyYU5ZTkdjZF9MM0VCWjBMY2J0aWFlemoteUZlczI0M090MkNHOEJaWXZueEFLY1E4QjZQQlR0Sy1lZXRnWmRaazJEY1BMZnhkOWw0R0lTNmNVU3hPeHhrN1Q0N0NX?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 13:25:17 GMT",
+        "source": "News On AIR"
+      }
+    ],
+    "ai": [
+      {
+        "title": "AI you've been using for years without knowing it",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hd0IzOUcwQWlCS0Z5amQ4UnFLOFJyRUcyZHp1OWFUd1EtdDYyN2xRbmVmbzVNVTd0ZUk4RVo2WXpDeDV0TmRSODhVRXYwbGhtdGwwMGR3WFYxaVhFeEpOYWt6NEZYeThYYS04OU1Oa2xRZmRYdUVPSnVxVTA5dw?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 14:27:44 GMT",
+        "source": "Pasquale Pillitteri"
+      },
+      {
+        "title": "Best Free AI Models 2026: What's Free and Where to Use It",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FSGoyTkZPOWtOb0xLUld6QTBoamp3MGg0b2pjcURBaXk2dllWN3B6SlNvYUMxZzdIUnM2UG5JRlVvcDhoY1QxcVlBVQ?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 00:02:07 GMT",
+        "source": "Fello AI"
+      },
+      {
+        "title": "China Plans Faster Data Rules to Support AI Training",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aMWpzR185b09EXzF1ZGdvck5wVm5SWmJvZFpwVjFQVk5IWHk1ODcyOGJfaGQzQnJoUzRJWm1HUU41ODh2OUxLVE8wQVdtWkVVSXFTbHVVWGVudGdVT0J4a1ZSMTBQYjZqV2VvZDE3bFdNMF85V1NMcjE1dUtabUk?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 05:00:22 GMT",
+        "source": "Emergent"
+      },
+      {
+        "title": "India's Economic Survey 2026-27 to Add AI Safety Chapter",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZMWFodmVQUC1tOWFuWDVNZUQ3STNRRVpxYklIM193QjlXb292SjNPNXV3WnF4YW9va0x6ajFSX2dwd0dxRkxVZU9HekRmZmszZ3FqUkJ1cE9iWnNHNUhrQThsbDY2VnhNT1RlQi02Ynd4alFWRWNaQTZnbUE?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 07:54:43 GMT",
+        "source": "Emergent"
+      },
+      {
+        "title": "Best Open Source AI Models in 2026, Ranked and Compared",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 23:25:53 GMT",
+        "source": "Fello AI"
+      },
+      {
+        "title": "Amazon reportedly weighs access for OpenAI and Meta agents",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTWZOQWxsbHU2MnJ5R25faGZCQW1zMWlvSG01RGo0cGgxVDQxOTVVRmI2UExHZUF1cC03czNfV2YwVDJ0WkNMMkVnU0M4Rnl4MmtyUVZ3cGYwS21KbTZ1alc2M0xGZzloTWpJRHlmLWZtLVVIei1McW5aTFEzV2RScQ?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 17:43:09 GMT",
+        "source": "Emergent"
+      },
+      {
+        "title": "Who Is Demis Hassabis? Wife, Net Worth & 2026 Role",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwUUVzQ3BZM2YtNjNtbGNZbjJvcHd5RVhqYWFIaThGNVprTUk1dmNBVUhmU045NldpMTMtVTJTVmlZdGlZQUw3dC15M1dIbmo0ellFNg?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 20:43:01 GMT",
+        "source": "Fello AI"
+      },
+      {
+        "title": "Vibe Coding Jobs in Chennai: Companies Hiring AI-Assisted Developers Using ChatGPT, Claude, Gemini and Cursor",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LTURraXlDX2pGN011TEZkekE2RGxhZ2tVYTBST0h4VXB4UWt4REtINlVOY2lmN2w0Tk5NOUhyQ2ZMa250eUZoZ2RvZUxWWHMyajdOZW9mcDJZWHIxRTl6MWlrVmdJeDlZR2xKZl9NNFBXaU9XTV9Sb01TZw?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 15:44:00 GMT",
+        "source": "LiveChennai"
+      }
+    ],
+    "markets": [
+      {
+        "title": "Sensex jumps 422 points, Nifty reclaims 26K mark on buying in IT, banking shares",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQalBJb2R0N190WkZOQzFiUUVBY2tyN25uZHlEM3I5aXc2Z3dMZnZiY0J0UGd3b2Nia2dadDdIVUtLV3hwMG1jVjdzNjRFckhwN3RKTVJxcHRveEV4VEJoVUs0SUFBQkxzS1RxTGVYbzdZTXZoZDRRc1Z1LWJKT0NyaFZpQnd6NE1INkZIdGJfM3VOdU0tWGFlSXo4RTVPUHFfaEoxajdOdw?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 04:17:07 GMT",
+        "source": "DD News"
+      },
+      {
+        "title": "Top 3 stocks to buy: Chola Finance, Hindustan Zinc, Divi's Lab by Sumeet Bagadia | Targets, stop-loss, market prediction",
+        "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNWDVTai1velhLVktiUURGRUpzem9XSHo2S3IzOW5NX25YWjJ4YjhZcWI0OWZfQlBhRkVtY0lFdE9xVDFSUnc3ZmR5Tm4xU1Baa3RhZjdvQ0lKVlZPeG1ZSG5KanhEU1JVMV9zVVBESVA2Y0ZLSjhCUlpMa0lmOUZLVGpyaVV5eHlFTW1FT2daR1NadlluVWZOaEJ5dEU3Q1ZpblpKRi1UQVo2OGZBMmFYRkNDR2U2dHZFc3YwbzBaUE5sVE5EYUc1R2x3UnA2NXJWc0JMc29xdFg2YmpBdmVNRW5mR2R6Ql9laUE4dV9iYVpsTGw5UkFCS0ZWZi0tRjNLdE4zTlRBWU1HVWp6QnJv0gGUAkFVX3lxTE4xS0w2YVB5X2s3RENMUDFCUWlTWl9xcm1EUXExTy1kcVd0X2VNY3hfSjIxT2lza0lzRnd6Z3dQS0FFcFhiQl9teEM5RGtTNGRkVzhSVGxMUl93MUpHSHFsbmFtbkdaYVFFTFFWMjdYN3ZrWEU1MWdXVG9naWg0eDdTS0RPbGpIY0hQNFVqR002UmhjV3dCMExnWlIybVprSFd1N2xUcjRvREFUcUlGZ3ZGZnZIMFkzaUU1MXM3MGVQUUVqRjdfM3ZYeE9BZ0NuY2YzTG10cE5OSkNKWnRMdzNiV3lSV28zOEZRZ3ZjS3MxZVg1UzBZQmpfdWdrNWN1aVloTDJyLUVPUXh1bDNBeVRMR1RLQw?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 11:42:35 GMT",
+        "source": "Livemint"
+      },
+      {
+        "title": "NDTV Profit Live TV: Watch Business News & Stock Market Live",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tNm5pUjkzYi15SHdrYW5vd3J1OGF1ZmVUdmtDd3J5am1FVk42UGY2R1B6WjcwcGpHMzBrVnh2b3BTSmRvMlViLThB?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 12:24:54 GMT",
+        "source": "NDTV Profit"
+      },
+      {
+        "title": "Between Red and Green: Nifty 50's top 5 worst and best days in 2026",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVHZ5U3J1RWUyTU1qRFY5MW9saEJRUi10R2hoYi1SSzNEUzdvdjI0dUp2Q0FpUktGU0pFdnRZQTVWdm92TWE3UG9LUHZ4YXMwV1F1MGhOMWEyRzd4bzVVRkJnVUwwV0I4dFpGTG44b1NObmUtcFNLc3pVOEVnQ2pSTTFfdFdIUENfRWpKRkdlZDZRVDBReVpKa3pmSVp3NmFhUHNJbURHZDc5S1h5RUN2UjlIZWZEXzlWSlpaS1lybEh4NGlkcjNTdHZHN3HSAdIBQVVfeXFMTmNJeUlrUm5OU0NLUEJGX1QxcGhBMHBlYVhUVW5BV1hoNzFhOFBDeklnRHFfRDRlZm9rNURWTHR4bUlFN0c5aVFDY0lFbnpCVTg2Qi1zMDFWYTlQMTA5SFdQX245aVNkYmc5ZXNmWFRpSzVFMTVRSFhlNlZnXy02VEpic0wzbGhzcmhrdDFmRnJ2S0dJTFJ4d3RSdWNMYm5zUlVXSW8yX3lmUTBoeEpkY2xjYTZ5Z2UyUjFMN3VvcHZzY2dkbDlwMHBER3EwM3ZTa3N3?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 10:46:09 GMT",
+        "source": "CNBC TV18"
+      },
+      {
+        "title": "Sensex, Nifty log steepest weekly losses in two months amid FII selling, rising US bond yields",
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWmxBRWh0Q3pTUDIzRG9qX3EtaUNISk5UTGZ1YklXYjdWWE52cFVQSWNnTk44Q3lzRnN2UEJlMFFYZkhGNHY2dW9wcEdocnh2T3V3b1BIVEJoM19nVms0TGQ5WTVNdnBYaGRETjB4SXNXLUNfcTNvRlFoVXdrR2xXUnpYN2FqUWlXQXBidW5BajR0X2VzVHV4NzJXamxyekVEQ1dEeVJEcElYclUwNDlGZXFlSTYzV3V4WHNaM2FySFQ0bGpORkdldVF6SVVkYlcxSndLTTNMdjVkYV9CRmFfZ19wSk5NS1l5eTVSWElsd1pmVXVXLTRj0gH8AUFVX3lxTE95N1l6SXRmdk9TekM0ZmV3SGVneVJJSU1JTDNyalA4Ym5mQzNXdVlWRmZaN0N5dTJtTWhKQmN6eFVwcF9GeDdRSlFDSFR0VzNpMnBPTm95VF9pQVlsM0lud2pTUkdLcjNGWDg5bkpDZS1LSDcwUVYwOEpiZ2ZONFhDWE9vOC0xVDllNDhnS2p2SE12VWxlS09YRmlTQk55R25XTk5kZ1NwX3RIcGw5b1FLQm0yclhLSUtRNUVHY3d4cVd1R3dPREtUSC1maGZEVkx4WFgyckxJUGR5X2J5WWhJaEdfb0VnbnVENUhlb1BfUVNUVzlteHdvZzZKZw?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 08:44:28 GMT",
+        "source": "Moneycontrol.com"
+      },
+      {
+        "title": "Will RBI Raise Rates Again in 2027? One Expert Expects a 25-50 bps Hike, Sees IPO Supply as a Bigger Risk",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSeDI0TkR0NE1FX0dOZUJFNl8wb0VrUVNYbHVJMnFkNHA4TWFBeVBjTzJwNFNaWHlySEpUZWpMTkVSemY0QU9NUjhIcFZLa2wtMGFCaDNKQVNybFBUVGltRUxvd3kzZGg0VkZRcWZBTXVaZ2w4WFBHRF9B?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 08:24:18 GMT",
+        "source": "NiftyTrader"
+      },
+      {
+        "title": "Your Weekend Brew: Sensex stumbles, FIIs up shorts & 6 stocks debut",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY1BVWUVvaTc0RVBKT05XQm9qdFFrZzZNY3Q0M050dkRGc09MeXNFUlRVSjJ3WHE1eks2M0VCWWNQdzRUa2FvdGgyZGdyN0I3V0lKa2xnQXV6QnNZaG4wTE1nSGM1Tmk5Y1J4WW14YXFXZVVlTTdJNFpic3RlOGZCVWRreE9XTnpuZGdxUDBvWE9XYkoxSmY0dy1seG5hWk01RFNLNE5xSEdNYzFqZVFfQWtYR25aT2fSAb4BQVVfeXFMTmF5RzVwa2xZSzdIM3RrWGp6WGdVM3AwZk1pQnlISzNoblhZc0NIYktBQ3RUbUVLRXV4Ykk4dE9GOGxiMUR4bkljNmNmVnVGR3NsTFBhUVhTLXNPcmlSSFpBUkZmVmtjYmJfZjlyNGNDTWpxRmFqQXR2a21SZDZxY0Z3Z012X25raDd5ZFhtTGFFeWJacmI4cTdPQUk0ZV9HVUVYUzRuZzBxc19JRUtFNERTMlhiVGZsdFY4dHRzdw?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 00:30:00 GMT",
+        "source": "The Financial Express"
+      },
+      {
+        "title": "Coal India - TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators",
+        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZlZEbFJPSW1Od0dPTTFJSXhMM0tnRnd0WGYxWGJXZ3R0TW1FRkdvYzBiR3JQQzk2M09OT1VlV3dwWHRfakdHSXVYSndvdVNOcTVmc2p1aXdSYU1EaEV6SC1WM2p0QlJPeXRiYnBaa0N3Qk56cmxqaThLR0g4elZUMjRNSkp0WEpoSldJQVBSZnlNMTFiNWstd1haZW9lanJveC1wMktPYzFWWEM5dWFPTUZFZUoxOW41MTg0MXN0dHRrTTJiakVRdmViakY4bzZLS1k3UTNYUWpFV2RhdmNkVEFnMXMtZ29xUkczd2YtbHViZ1hJeV9hZ3pKd2FJXzAy?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 09:24:03 GMT",
+        "source": "The Economic Times"
+      }
+    ]
   }
 }
