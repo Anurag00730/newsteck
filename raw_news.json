@@ -1,20 +1,69 @@
 {
   "date": "December 30, 2026",
-  "timestamp": "06:36 AM IST",
+  "timestamp": "02:24 PM IST",
   "sections": {
-    "world": [],
+    "world": [
+      {
+        "title": "Maldivian presidential aide says denied entry to India, held at Chennai airport for six hours",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOakdtNnNlSUZabVdiTGczOW5LbUtjaGZNelpnR0o1YXgyV0tGMlNqQURrLXlWZnRvRjJHakVUUlBpTmptVUludHZST192Q29BaTVqODVzTmVYRXhrb05EVlJyc0FXclUtQkpYQ0tZMFVWZ21GUUdwNGpuTUJiV0lvQ2lPMFRSTG9WNGM4eTUzSU9fdjBoalRTY1Q5NERpYVlWclVROV9XaEZoX2ZHRUl5NXpZeW16OGxiNmFfWjRXQUxoMC1xTC03b3B2RDJDY0RIT0piSWFXMjhvTWYwRndVWVFzenJad9IB7AFBVV95cUxORVBFMUtESTBHaVozbEJwZUVIek5vZWxCcU9mZ1hBSC0tLXJVQk8tamNsTDNqc3ZBTm02OTFadXVWUDhBUzVSaTY5Rm1ldzA3R3BTSEZjR0VlMlhWRXp4WDIxQ0lDVHZGX0pEMTl6dmROeUV1YzBPVDdIYlotQ1dTNXM1ajdTc1JMNll5V3VHS2tiWXRWUkxheGJEblh6TmdvRlh5Q3VrSVg3c2Z2SEYyZFd3enBsby1mRHZOeWpiWlVSVmc0WU5SM016LVVXZldxUHFXUE8wVV81VjFQSmtnY0ZtVUN5SEhuTWl4Mw?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 05:20:28 GMT",
+        "source": "The Hindu"
+      },
+      {
+        "title": "Umpire SK Bansal dies aged 86",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa0tHYkZxbUVTVG03UWdTcTlmMlhoZ09ELUNJVU02bE1HTjFyV0Fva2ViaEJEdVc3Wlh5ZW5hQVFnTUk3MldWem1nMkh3aU8wcExPVDU2UUF1RFZUS1pmdFM3dDljVWxvMzRrdFJmb3Uya0NyRUZIUjF1cHk4cm91dGFDYXBOd9IBlwFBVV95cUxPYW94Tm80NUQxbHk5cWIyMUpjYmtFRG9iM3k5XzU1N3ExWjh0X2JWVVNxMzFka0FCU3Z3cUhEbmltNTUxRkl5RkNMZlA1WU4yQ19vZEp6T1h1X3N4Szd5N2EtdjNJOEp2RUJaQU9WN21DQ1VrdmN0bkJ5cThiMjY5eUwwNUFLWnJYVWE3OWIzMHVfb2M2ZUFB?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 04:26:32 GMT",
+        "source": "Cricinfo"
+      },
+      {
+        "title": "Canadian government updates travel advisory for India",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORk5mZjNWM05kMFA2SkFheFJqaE9zbEwyR3NUVFN3X3JwUmY2WEVzVzg2ZkNEMHJzQkoxRGlHVUs5QU9MeE90eEJoMExaV1lZSXVmbFJGZ2drR2FDZGNRLW5KRlBxeUpFaWRPdmp0eFVJVTRNb2hzM2xVMWozbDhmZWtSMTZuQQ?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 22:08:15 GMT",
+        "source": "News On AIR"
+      },
+      {
+        "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTGE3S2FpMXMxd0JyUm5JYTE5Si13Z3lUSl9ZNV8zQUJ0Unc2TUZ2SDJaVXNuVVZkcC1mdnRlWnAwdWhoX3BoVnd0dTN3RWJ2X2NabVlGZUtYRHVXSGJ3cEZ5VzE3U19IejQwWVZ4dTZCcW84QjJaVmtzeXlOYzJ3b3lqb1c4TGZrUDFPZVE4YUpIc0ZucDA0d1kxdzQ4NWxrU0RJcmRIaEdkT0ROVFHSAbMBQVVfeXFMT0lBSkF5ZHBJdVFaa2x2bW03eUdnUWlBY3dCNU90WWxQUnlCYVF2MEZvYzU3WFNoSThVaU92SVZRclNac3Y3RlJPeGJtYUxFWGQ4THZxWHJTclpkbldGeWNkNWZLeXY2ZF96ZjEyYmZaVjF5X1hORGFwMlIzR0lLcnZaZnFMV1otSHlHYnJPWDdQMTdIb01PeTZ2djIzUV9XLWpZTjVXOEtIb2ppMjV0Yk9NeDQ?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 18:54:43 GMT",
+        "source": "Al Jazeera"
+      },
+      {
+        "title": "India news: Seven Naga men shot dead in Manipur",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkc5a2NNaS12bTZHeVFWM0x1ZWgzZF9TTC1DaC14VXp3blNiekJUUEhxY1dWMDh0TUYzZnVQTFRTV215UF8zblZNVGpGUkltN1lTSW9mdnFMVjRBQVhYQmQtZnpGbWl0UlByVTRkSW45dDNsdlYxQ3hGYkcwZVU2X1VCMTYyejNQWlE?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 11:46:17 GMT",
+        "source": "DW.com"
+      },
+      {
+        "title": "Maldives President's 'Anti-India' Aide Denied Entry, Centre 'Looking Into It'",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNGZ3UFplM1hZQ1JFTlNrQUU0Q3pjYXQ5Q1Y1ZmxIVmROOGZvUkg3LXFEYUNPUWNSMEJON01NNjI2dEhvaXV3UEdHUlAxamk0QnZoN0xZNWJWaXhGV2RqckN5T29xUi1YbnB0cXdIX1VJNnN1NGFweXJzREF2WUxzd2xnZVFNSUNGZThRbF81ekpXSXRodk5UWUFDcVFXX25HYTVScWNvX0FOcS04VlQ0akxPa2x1bDlTVHRYRHgwQnpxdlFrM3oxaFZ2TEppajVNVHhiREtB0gHeAUFVX3lxTFA2NjBuUTFOQjJYd0d0QTVrc1RoX3RYX3NjNFg5RGY4aUFkb2hqN0UtcFJSQUZWWHBIRnQwSjdxTjJvcGFaLW1hYXRXTWZZRGU5MS16UWE1ckNUTlYtd2VjX0NEY0ZJVzVJaWN0b0QtM0l5MlZBdnFwc1ZSNU5Bb2dfd1I4cUdwa2NSQS13Ul91QVZwTGxiaklGd0ZsdUQtbFdzN1M1VUNKRERaZWRDWkhQWjFMWHdzQWtEbWduSEstTE5lYVlMTkswSGE2NWRaT0hsMnNsY080MmxyVUw2QQ?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 03:21:06 GMT",
+        "source": "NDTV"
+      },
+      {
+        "title": "India Picks 5 Firms to Make 5,400 Tonnes a Year of Rare Earth Magnets",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xNGtfN2pGQUE4UC1qWFEyZUtLTkljbTBEalROSzIwZzFDZmpwU29xZVlmTXhLT3R6czIwSm4xTmcxN19PX3BrT0tzeFk4bWgtSGZ1WGdpUm5sMGpQUVFYaHpDNzA4b2hI?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 03:20:18 GMT",
+        "source": "ESG News"
+      },
+      {
+        "title": "NEWS RECEIVED FROM PUNJAB STATE UNDER THE LEADERSHIP OF C.M.SH.BHAGWANT SINGH MANN AND OTHER NEWS",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQjhxd1lPVGRiZEM2R2xadjN1WGR3LXM1bE13UXhmSWlwRXIyODdhZnlNWU5pX2ZEbHVjNU5VbUtLb0w5cXZZbFEzSWpQUkVxV2N0NGx5TWZSVHdDbVc3NE1ibmtPMHBFU0pLblFTZ2V3T2ZDM1RaS3hjTElNalFQd1c5Yng1RndCbVB2cC15MmFzdVVnSm5EbzNJOUdWUkJFb21vTjNaRzd2V3VUbl8yZm5leTZsazc2RVNyUGNSR19xaFhES1g1UF9JbVdEMkc3VEZPZmE2Sk1rbjhpZlNsY243V2xEN1h4Vmo5U0FURVZHQQ?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 03:20:10 GMT",
+        "source": ":: India News Calling ::"
+      }
+    ],
     "ai": [
+      {
+        "title": "Grok vs Claude: Which AI Is Actually Better in 2026?",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5DaThzMUVFYzI0VVVmcW51dWp4bzFQUUN6bF9JcFVSc1dtM2tXXzR2WWRnRDFZeHdtUFJtVkdDN2ZONFJhVTVFY1A0NA?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 03:27:03 GMT",
+        "source": "Fello AI"
+      },
       {
         "title": "YouTube leads global AI citations despite Reddit’s unexpectedly broad reach across answer engines",
         "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBOVzBnUUN4X2VuYTlZYnoxa0xia2lyWTRPcjEtRElpVWljLUNXZGFpbXVYbmhZdk1WbHJSZkx6b3hQZlhCbDlRREkwUUJvMUQ4Qmsyd1hscUFXeTlPSVliVnRYQ2NjMjBqdEwxYnVLWkhQZG5HUzJ1My03VQ?oc=5",
         "pubDate": "Tue, 29 Dec 2026 18:23:15 GMT",
         "source": "Marketing4eCommerce"
-      },
-      {
-        "title": "Even a broken link can trigger a dangerous AI “meltdown”",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBRmdjU1FCOWxHS0NZQnNMMlJrYzhtQ3BDd1FRZWJLM19ZWVhJRW5rVUJ6akJHdjVmUHRjTVphdTd1TFRVSGpuLUtQOVpFVVhzYzJ3TFlMNFdOWjVQcTZNYU5OTlJvUzlKNXNSWFNUbw?oc=5",
-        "pubDate": "Tue, 29 Dec 2026 08:03:14 GMT",
-        "source": "Science Daily"
       },
       {
         "title": "LM Studio guide to running AI locally on Windows, Mac and Linux",
@@ -29,42 +78,66 @@
         "source": "Mashable"
       },
       {
+        "title": "How an AI model is built and what its weights reveal",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTm1TRFNJVk5Wd3dZN2h5TXB0ckdSSDRZT2t6cW9qajFuZVZIMVZ2S0lPNzRvWUU0Vm0tbG1NVFlqVW9aQUtOQ0p3UFFjNm9ZTV9oeTdNZXFpb3N2a3Zrdng5Q0kwUXQ3RTRiU0szWWZmTk83eUtnRDJWNWRGSGd1S21NWGttV3lr?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 08:50:26 GMT",
+        "source": "Pasquale Pillitteri"
+      },
+      {
+        "title": "ZeroGPT Review 2026: Is It Accurate and Reliable?",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFTTlvbGx6TmlpVC1yeFRDTmtCUGNVLUdjanlKc2ExQ0hvSU9Eb2c1NUswMmhITFQxTnU2MnUyeFRodkFybWlvVUFFZw?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 04:07:34 GMT",
+        "source": "Fello AI"
+      },
+      {
+        "title": "Xbox executive suggests fired employees use CoPilot to cope with Microsoft layoffs",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObXJrc1FLMWkyNVd6SmFjQVk2eWNnUEo1MHp1bDVIZndzOHBRRW9qa1BhMVUzemZjaGpJV1l0N0NUTThya1lzZlZaYThqY3ozZnNPb01HdkpVeTRmQkt2dnVSZkg5RXE5ZHdHMEVudUdIZVlNNGJkY2FUMm45TDJMUkdldw?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 10:00:00 GMT",
+        "source": "Mashable"
+      },
+      {
         "title": "Moore Threads unveils MTT S180, a 96 GB Chinese GPU for local AI",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZm9Jci1PcTdlQi1Kb2dPUFVTb1VKdmRxX0VnTFZQNDgzaUlfbW82VGhFWjlRZUVhWHR6NW93X3VoeXBteWtLNU1DT0c4U0FsNFA0Z09URjl5Z0xIejl6TkRmSGw2eU94SlFxU3VKa0tlcmVweFowQXpkXzVURVN5Q3VEQkYyeWp1Sk5tbks1b05vQ01VVXl4eA?oc=5",
         "pubDate": "Tue, 29 Dec 2026 09:46:09 GMT",
         "source": "Pasquale Pillitteri"
-      },
-      {
-        "title": "This software engineer is charging Rs 24 lakh a day to teach AI to bankers",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOV0l4SENNVzY5NDI3SEdoNHl1dzNpNGtTNGlxZ3ZqVUFFQ3BfcDBzYUdadk5GU1JyZ3pOUHJXRXhfYWYxdGdBeEhIeXd6WDAwVDRpTUpTRHhScmd3M09oV3lmM2xZUVZFZ2MtaWFncENQUWFfdVpXZjFfVUFocTdOTHBObWlDZVBvMlNuV3I1aW1XdUg3aHUycUhKX0w2N21vNXp5RzM1Vm14REpQQWQ3MGhId1RiZFpHRllxLUg4TERvbW1kM0t6MWdweUJmV1ZrZ0ZuV3N5cjLSAd4BQVVfeXFMT25QeEJ0R05wYlZMejBHdHNNSVMzbFgtajc3cjh3RE93eHdHZU9Ed192Wlo5ei1ZaDF4TXR0dTRjRnIzN25GSkJmWFM3cFM3OVVzaXVWdzhRcFRVb0UyTzZiV084UjMwZEpJT3lqQUdSRjNrcy1pbm9HczVHTzk2MGVTSklyVGJPT1RXQTZhOGFhckJRRjJER3JWWFI0R2JPeDR5WkdIb0RVLXhqWVdDZ3hKWmNSaWp1SndkUnRyZjNLNjhZanNnaVFIN0l6aFBPQldxdUllZkZxdUM1aWJR?oc=5",
-        "pubDate": "Tue, 29 Dec 2026 07:58:44 GMT",
-        "source": "India Today"
-      },
-      {
-        "title": "AI-Drafted Bills Prompt Joe Morelle Hiring Vow: House Drafters Take Years to Train",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUHRxcTVrWUpFMXVKUGtfejlISTU0ZVp0b21NN3VLZk1iRUFEODduaUZHVjhkQVhhcktGa1RWYUl3VXRXOWdYdDBzX0pLcXJFeDFNcFZzZDhjV2Fib0UtYk4wQVBOSEpSLVhOeVRxa1A3Mm55OTZTSDhpcHNVN3VmUVhXNFdTZkxPR3B5bkZFNm9KcE43SFNIOFFLMlpGOFRqSUpMc1ZnRkRlQUhTTHJ5VTNyc2NTT2lwQ3BsQ1RxLURxaHQxTmxRdmFWQjdFUQ?oc=5",
-        "pubDate": "Tue, 29 Dec 2026 02:35:52 GMT",
-        "source": "Tech Times"
-      },
-      {
-        "title": "The year AI broke our faith in the written world",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUjdBcThpUWwzV2RhbXVvX0lydjItQk1vb3BMNUI1RWNnY0dET2QtSDV0cENkNnJUNkFxWV8zTjBGc2Z1RjVRb2xtSGUtOWZaUkNLTEJLT3RFZDkySDkzTHFNS2FrMklsU2M4TnVaQUF5d2RMYVMyc1NzNnVuMkItZS1B?oc=5",
-        "pubDate": "Tue, 29 Dec 2026 11:15:00 GMT",
-        "source": "GNN | Latest News"
       }
     ],
     "markets": [
       {
-        "title": "Why is market falling today? Sensex slides 600 points, Nifty below 25,200. 5 factors driving bulls away",
-        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNMWVPeXZ4UkRLVVFMcnllU0dnMXlIUEZpRFRqTjkxY3A2UVBxNVJlYzFrNlgxQmZhMVRNaGsyQ1NvZDRRLVpWSmZmZ0xibGNlZ3A3T1BWSHZLNDkybkEybERueHhISUVqZjBDc0dLTFBiSzg3eGRod1VhUEw3Zld6VVowZGp6dl9uZ1dadll0Vk9adWVqS3lkTGpPTFR4SHlOeTVqbndfYy15TWI5dTd3SFV4X1pmTzcwR3NwSGpqZ0NlZkZBUGZxWVVKR0pfbzBmYVZBbDFFOHlyRDZEWG9wQ2M1YWJ6ZGprbjFhNjVkWEk3RzR5TkwtOXFieEJic1JHNmJN0gGIAkFVX3lxTE8yVExRaVJ0T0stMzYyTUpBcWdIRDBnbFlQbk9zdUFnT0FXV3dXVjR0UGlxYjBwbEVEZ3JuVS05bVd6dmN0TGZKR2dwNzFqRi1yMDAxQk1kYWxmRUtGcHhpeFdTSFNqaGdzOGhhQjhuTFJVSjZJODhIZDZCdVBrVlhsWWNzR1Z5cEtjUzlEN1Q2YU0wQXl5UHEwM1FsZlBMOFRjeDVwNUk3aUs5Qi1FTEJwSWwxb0dhNjB0ZjN5Y0h5TlZveWZWcWRCZTJjcHFiajYtSWN3cXE3RTdnaEVZY1ZSd0lQeWY5eGdnTnNHVDkxM25ZVHlKTTdCZGZJajJ6ME5IanhMc3hkZw?oc=5",
-        "pubDate": "Tue, 29 Dec 2026 07:55:04 GMT",
-        "source": "The Economic Times"
+        "title": "Stock Market Today: Sensex Crashes Over 1,000 Points From Day's High, Nifty 50 Below 25,200; BSE, Jio Finance Top Losers",
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTXBBN0dOY2VOVnU2WlR6MkFnc3pZaHJ2Mkt0M0k4dkduczdweE1BUDRjOXROM2h4UjN1WGVxVXJrN25rcjRORW9IQ1paYkZZb21hR0RJOXBVX05wOVRHOF85Z2dJd3A4N1dIOUx0aWRJUUxmS1pvZTBDX1ZWcnRjUVpPM0FZRk5VZl9mT2MxeEVEUzg1RmN4aDJVbEJEWTNNWXBoZ1pLc1dBckdlYUFuTUhuSlRxMm0yZnl4UmFLU3NYWkhPOGQtVGNoN0ticGcwQWVqZDdkaUl4ak5IRWlZTE80WnVkY0ZULXFVRFpQMVhWWkxIcm5fMTlpaTE3QdIBhgJBVV95cUxQYWNfQlk0XzM3YWVZM1dkZnNDY2JmUk1QNmdnM083WVdjVFVVMVk2QVlha3M4Q0dWS3R5Qk9DY2xuSXQwM05yUU9wU1Mzc2J3WEYwYkRhWXhSLWhDR0c2cHJNc3NXRDdnNkZiZTdLb2FwZ0U1TEtsUTg2ZUNUWU91MW1GMF80dnQ3US1iSTQ5VVBCX2ItMkNiekQ4WHRYbnRDMFkxQ2lUdTVCeExmVzF5Q3pMTTNDU2JsckdFSGcweHUtOW83bmxLR2lzNzBvQzQxcGcyUl9MZzhUeWlYV2pjeEx2c0h6ZHQyYjg1VzRmRXItU3QzQy02Nl9ZX0Vyak8yVE1JYm5B?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 07:39:03 GMT",
+        "source": "NDTV Profit"
       },
       {
-        "title": "IIFL Finance Shares Jump 3% as Blackstone Sticks to ₹5,000 Crore Investment Plan Despite Tax Dispute",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQmRmdGUtWnYwTmlsWDFQaC1sV0tydzBhLWtKdXpiYmdmOUtGNkpSeHRMek5sWWhHVmVNZS1PRE91M2hGV0YycVQxTkxKamx0QUxZZ3JBcnBKSnRsRVdacVpFYzh5UWZYWndOd3pjalQ1MVNyUFduajRuQlkxQzdZS2hJQTFpMUJucW9ObVVqUWFtSlF1QnNHejEwdS1VM0l2VFd0TlZTeHVGaEJqb3dlMHdHTDBvalVpVVZNaGhJTHMwdnNtcWtUbEU1WTk1dERfeHE5c3pSb3NBVFU?oc=5",
-        "pubDate": "Tue, 29 Dec 2026 05:55:42 GMT",
-        "source": "Kotak Neo"
+        "title": "Sensex, Nifty open higher amid continued FII inflows; global rate concerns cap gains",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbW12ODBBM2s3Ty1TZV8zbG5KSUhERVphTVVTUFd2ZkFCOVV4bFJydTI5VmNpVk0zRkxOVDhhR20wLXNDU0RzRnBuZjVlckNyWldybk0xY2xDbnpkTWhXZXZqZG9GTmpNN0hreENLdHVWYklwemU3SHpzNF8zaEV4NFZlTEFnQVcyanFyNlVQdVdpY21qYzlsS3BLVTJUR25JR2RuOTZILVQ1LXAwTDFHaGh1OFI2V3U2clVqQW94Vi1vRUF5TTExcFdhQjRZU2w3MlhvRNIB2gFBVV95cUxPQUdaRVZwOTU0YTBpcnZrTnJXUFhIdmF2YW9JanI3N3R3Y05nUDl4UldmVGdiWGsyU0NnMjZNUDR0UWkzbWhVODd2YWotSWFlZ2h2cDZMUVl6d1laRktJeEkwcmtCa3VRSkhNSnR3akdKclBZbXFhMzUxSjdEQzZvSjNlYVY3UVNkSnkyallXQ3lEQ2VsSTNUWm5Yc1pyUklkSXhlS0ZLZGtiem5FMGNZSlctWS1rbGhXQ2IyeVVaVVNsSWhtZ2dOX1I0cUphVVN1Nld0TDc0b1oxUQ?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 07:52:32 GMT",
+        "source": "cfo.economictimes.indiatimes.com"
+      },
+      {
+        "title": "Stock markets rebound sharply in early trade amid easing crude oil prices, foreign fund inflows",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPb3dBZHNNeV9XbGpKVFo2SVJyczFTZFpqSXJaSnphZWRFdDB6eXo4VDlWTDlsSnBLaTR5VC1rRGNocnhzcnh4WXhMcjBmakVKTTAzeS1MVlZFaWViWDNBZEFiM19NeW5zeE5UaW9HMU5ETmJKUFdXYTFxNkJGSC0tQ0JjeUNOQkJscHM1SVpEbFRwV1U0QjIzU3NrdG5zZ2xlc1hTZGRXVXlia0Q3SWwzVElhWkJaZ1JVOGoyb1J3cEJhOXVDclMwWk1uTjFmRFlkbk5wTEVPVjV3eHZXZDh3X3h30gHvAUFVX3lxTFBuN0l2cmVYY3NVaktoSThmci13Qk5hX3JTYW5uV2Z2NDNONXZBbDFQc2F4T0E1VVBHdzRqbjlLczBUSDAyNnRiR3BjdXNzSjlWM2FrWmx5MnJoQ0xUVVI0c3J5LWFndFpvclRUc0pMOFdhNWZuREJ2QnlvYk14Ni11YUpsMW1zQ0luakxBUkkwNDZ4V0d4Z3ozcUQxYmJUaWk4SnRXQVYwQU03ZmtVVXRDM3I3ajJtcDdYM1NLSTlnRzNOcUpQbEtva3lqSjhNbjFQTzhINzJ2RF9iTjQ0ZU8yYy1zeF8yTzczOWlHRDdn?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 04:30:54 GMT",
+        "source": "The New Indian Express"
+      },
+      {
+        "title": "Sensex Today Rallies 522 Points | Nifty Above 25,400 | HCL Tech & Bajaj Finance Top Gainer",
+        "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPeHpGRlRQclV5Sm55cF9TXzNQRHUtcW1zV2NxVnlxUVRjRi1DankycnE2end5ZWRhSDlTc3dPeERKMWpySzVyV2hQckRnWDJBblRXam81QWp6dTdlaUtLUnAzTVFfTXJ6RFFoT2NLT1VBRVV2UXRvdkdpaklwMWFRMjNpYkR1Wk5Ca0FsRkdPdk9IOGlrRkZGM2d3OXJuYmhJNmRoMm9rQ1lFa0VHR3ZLSlFwaFdYNGFkVEZURlowVHJodFFuTkwyT0N2WEo5dmpIaHVvblNHTEY4c3F0UTZsa0NxWV9zSzFrdU9yYTZYbDI0R0xkaUVVUUdfSTJ2OFY2ZFdzYTR3dWhaZ19xR25YbTA0dXNDcF91cjRwVHJnb3RUR0hmNnA1TC1QUmVfSzNWWFdsMDhnd2lBZHM4MmNnVXRhMVFnYmE3SzV1LW00NkJmZw?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 04:26:42 GMT",
+        "source": "Equitymaster"
+      },
+      {
+        "title": "Top stocks to watch today: Jio Financial, IndiGo, LIC, IRFC, shares in focus on Wednesday, Dec 30 | Full list here",
+        "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOTGtVdzVlelc2UUtQM2NDZ1NUNGV5MkRHTlRlSkV6OHJZUmJVVjJveEE5V0ZRTkc4QkV4azNsSHVueU5fem1RLXhNMnhjd296cGstNmt4VVJ0VzgyOEk2NEhoU0dYWWZJUF9McjFkMHQ2dkFuVE96VDJYMjJCOXFMMklrQ1dxcy1NcXhmZDVGUnRIM1NLMGtRamo0TVRyV0p0QjRQY2xBVkVvemFTT0lQeVFGd0xXWkhkVzNhMXUzalZMV1hKX2hfYV85STNFdDN6aG5SWEpGTG9vQjdZUm1UTk9fenNMbFZjOG0zb0tjSVJSLUJFa1lnRlFuS09MZy1JbEZmVVhFRdIBjAJBVV95cUxQajZGb29jaEowQ0h2d08xTUw4WjV6d2hHQnBySGdfc3JkMXE3bkFBd2lQV2hBZG1Dd3RBQ21BVHNYR2kzeHU0cU01a3J3U3JXbk42WmdMY25OTlpyZFhMVURvelo5NXNaMW1FZHEtanpqLThQYjRXZzRYSU1aWHdPeEhKUm9DQjkwaXJET0pXdnpPcTRtYjZRREJPV1lFQmdVVGxIMkZ5S1BCdm1rS29Ra3ZLMW1xLXBRMi1YTG1rNXRPaXU0bE5NSTZUMkpnVnhxakJRaFhTMU9jMVczdGNpWFJZLWdUX2tSVDF4a3pyTlhQeE9GOVhiUzN2V0pDM1RNU0txZWMwTmpPTXct?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 01:42:53 GMT",
+        "source": "Livemint"
+      },
+      {
+        "title": "Nifty 50 Heatmap, Dynamic Heatmap of Nifty 50 Stocks",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9STFBjTkk4a3pucXBKSkxhNGpsVndfQTcwUHE4aG5oRmtPUms3Y3VHWDlIYnZsRVRtWTZPUm5MYXAzSlFnNkxCbHpnbF9BUzBkNEY0ckxwQXJldzNRWkE?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 06:22:43 GMT",
+        "source": "Trade Brains Portal"
       },
       {
         "title": "SHRIRAMFIN Share Price Today - Shriram Finance on NSE/BSE",
@@ -73,34 +146,10 @@
         "source": "scanx.trade"
       },
       {
-        "title": "Indian Stocks: 10 Of 11 Headwinds Have Turned Into Tailwinds, But One Risk Could Spoil The Rally",
-        "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNLTJUR3NFbEhMeEVGMVJHWFRjaUhZYWFUXzUzNTlKRW5XVjhHWGwySzlSNVpIbHY3Mk9RMklvMERSQXh3U0lYMmdnWXdic2lBLUgxVUhSbldnWjdjMk5SV3V5VzA2cWJQdXVCYUhVSElJRXlmNE5PYTNfQUxuVndDa2tVUTJmY0dYbTloVS1TR1VLUlY0OVE2d1g4RVk2WlFFZ3lua29iSS0zanRRU2l4U2tUaTdhN3V6OHdoMU83ZFcwQ1BQQnU4eXNidWZHQk5vcGRuTUZ3VllHbDVWMXNZMkVqRXI3ZWlTaGRTbTlHLVpEWTQteko3T01Gc0dkaU0tZXRJUklEVHlGTF84V29ZVVp0NFdaQlhpUHFSYtIBpAJBVV95cUxPRTMyNXNKU1M0MHlLeTNDdHNXYjZ2eGwwU1QyaE5fQ3U4NWVuODFZR0ZQWnVhQVd6UlR0a1QwNmlzQ1R4dXlHc2c2OXpjUjNoMFU4ckdheWRLeTF3MldyVnJiMDFMUUtJN2hMU0hkbDdxM2JkWmxISlZhMXZVYXRRdVFJVnRQYW1xdWIyV3BEMGh0NHp1MkZxUW5iek12MWYtMlpYUVYzN2xEYkljT0JFS1p6VUdKVW4zcnkwbURFcTJXYUg4THZnR2VSb1k1Qm9KT29Eamx0T1ItWXZZT1laTXpCUWREVV9zV2FoWkd0NzNLWmxQQjRzRkpVdm1vcWlkTThMaWhITmlBUUhiZEtlcnI0N3JEUXhsOFNMZzQ5b2s4cFNq?oc=5",
-        "pubDate": "Tue, 29 Dec 2026 07:42:48 GMT",
-        "source": "NDTV Profit"
-      },
-      {
-        "title": "Sensex falls 350 pts from day's high, Nifty near 25,300: 3 key reasons behind market decline",
-        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWVJwOUtYV3NwUXJCVlhtMERNTFFXNTB0Y19XSEJGcGlJSlgxR0xUNEV0ZGZxWTBQWXBnVHJzSG9FbGFWVFpTOFBSMjhXVUZnVmR1V2Q4b2paTkxMTzFVY1gtNUdFdWxJRW9lTzJaUWtUVkpvRG4ycUhuc1IwaElOcm9lTlh1UGhuckZya0VpTTVqM2M0ZTNFUlBBcDZpM05xaVlaUV9FNlNuRTByMlFpTmhzRjdxVURFblpHdHRtcnpkZlZkY3ZTQjZYM0tLaGJDMzlCTDNDaUtRMzZUcHJ5V29Dck5JZnBjNG13SmQxSDnSAfABQVVfeXFMTllScDlLWFdzcFFyQlZYbTBETUxRVzUwdGNfV0hCRnBpSUpYMUdMVDRFdGRmcVkwUFlwZ1Ryc0hvRWxhVlRaUzhQUjI4V1VGZ1ZkdVdkOG9qWk5MTE8xVWNYLTVHRXVsSUVvZU8yWlFrVFZKb0RuMnFIbnNSMGhJTnJvZU5YdVBobnJGcmtFaU01ajNjNGUzRVJQQXA2aTNOcWlZWlFfRTZTbkUwcjJRaU5oc0Y3cVVERW5aR3R0bXJ6ZGZWZGN2U0I2WDNLS2hiQzM5QkwzQ2lLUTM2VHByeVdvQ3JOSWZwYzRtd0pkMUg5?oc=5",
-        "pubDate": "Tue, 29 Dec 2026 05:28:47 GMT",
-        "source": "Moneycontrol.com"
-      },
-      {
-        "title": "Sensex falls 337 points, Nifty ends below 25,300 as crude prices climb",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeDFKQ0VmdUxlX21NOUlVY0U4aTBCLVRIQXIxRGFfajRMcnVJTkd5RTlpa0dZRWxlek1LZnJzQXNCM3lobC1BY0pxMXpidUxhSHNMTHhXVXRSUHRqRzRxT25GaTdFTHFTcTdKWVgyOXVSNExqM0wwSGVhcU4xSjlJTnFVQlJoMEFXd3lXRG96akZfRENsQnBjQTd3?oc=5",
-        "pubDate": "Tue, 29 Dec 2026 12:12:19 GMT",
-        "source": "Goa Chronicle"
-      },
-      {
-        "title": "Sensex Today | Stock Market Highlights: Sensex ends 340 pts higher, Nifty near 25,400 at day's high",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNXVJMXRsUFN1alEyMjZha3gzTF9Oa0lyeG5ZaUZnY0oxLXhTV3N2cE12Szlsak5GbVFrTjdBbWdaLVFhdzFrSzJ1UnNFcWR6bWlVai1oN2ZpVHhXT0Qtb2RQdC00RVNCTVR3VTVuWVh6Qml3WnlXQ3AxZDB5bHRUSjNNTmNZRllhakYtWHh4Vi04U1pWdEVqWERmUENzNWdKSngwVmN3eFBCbjBMZmlHRXJkcWdoSms4Z2s4UDRLQ19aeV9GZXZEWg?oc=5",
-        "pubDate": "Tue, 29 Dec 2026 05:41:51 GMT",
-        "source": "IndiaIPO"
-      },
-      {
-        "title": "IndiGo, banks rally could keep Sensex, Nifty in the green",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ2FfR1ltM1VpUmVyM3VGRmNXaHVyYzN3YTY2SVhXNG44emkyZVhXcEtxcVJYV1ViQV9BQjlFNkU5azVydmxCeUtWb2RFdXlFVjFua2dDcVJFSTljeTJHY2N2UUNySTNXR093NFlOMHZSWnI0MENtTVM5aXM1LXBNclNHQy13aDBUbUE5V9IBkgFBVV95cUxNMWM4UldLc2s5X3UzRDlwUERCRXBjNlZqc0hFXzZwT3loNU1PY25nSnFOWVFsS2dXZDFDWDc0X1djMEhXLVd3MmMxb2loTkw3VUVNQUZOTmJlZlBocDZXSmtzUzZpdXZrV1BvSjdVU1V3ZmtfYlRCaU9yclF0ZGxoTVI0Rk0tcWMzNC1hUlh5dnpTQQ?oc=5",
-        "pubDate": "Tue, 29 Dec 2026 04:52:49 GMT",
-        "source": "The Week"
+        "title": "Watrana Rentals Yearly results, Financial Summary",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUVBsQTRvQnpNQ1B1NHFtTHBuV0xmY3V6UzJDWVM2VXBHd2Z1aWE5dVQ0WllndnRRZGx5UkwxcVotemt1S3JXOXNQaThBT0VaVWhkODhuUXNLenBUaHA1QzhITDZHU3NzcW5vY05aZl92RkYzUmVVOG8wdlpQdjV6ekN3?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 18:21:53 GMT",
+        "source": "The Economic Times"
       }
     ]
   }
